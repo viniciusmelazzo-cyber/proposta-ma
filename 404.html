@@ -312,6 +312,14 @@ section+section::after{background:linear-gradient(90deg,transparent,#112B4A 18%,
 @media (max-width:900px){#itout .wg{grid-column:auto!important}}
 @media (max-width:640px){.flow span{margin-right:0;width:100%;border-radius:10px}.flow span::after{display:none}.sgi{align-items:flex-start;flex-direction:column;gap:4px}.sgi>span{max-width:none;text-align:left}.wki{grid-template-columns:minmax(0,1fr);gap:2px}.hr{flex:1 1 45%}}
 .hr{text-align:left}#mkf{justify-content:center}
+.doc{background:#fbf6ec;color:#1a1714;border-radius:6px;padding:clamp(20px,3.4vw,44px);box-shadow:0 34px 70px -30px rgba(0,0,0,.85),0 0 0 1px rgba(200,162,92,.35);font-family:'Cormorant Garamond',Georgia,serif;font-size:17px;line-height:1.5;min-width:0;display:flex;flex-direction:column;gap:12px}
+.dch{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #d9ccb4;padding-bottom:10px}
+.dch span{font-size:30px;letter-spacing:.05em;line-height:1}.dch small,.dcf small{font-family:Poppins,sans-serif;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#7d6f5c}
+.doc h4{margin:8px 0 2px;font-size:20px;letter-spacing:.08em;text-align:center;font-weight:600}
+.doc p{text-align:justify;hyphens:auto}
+.doc mark{background:linear-gradient(180deg,transparent 58%,rgba(201,169,106,.55) 58%);color:#5f4414;font-weight:600;padding:0 1px}
+.dcf{margin-top:auto;padding-top:18px;display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.dcf i{display:block;width:min(240px,70%);height:1px;background:#1a1714;margin-top:26px}
 html{-webkit-text-size-adjust:100%}
 body{overflow-wrap:break-word}
 .prm{flex-wrap:wrap}.prm>div:first-child{flex:1 1 120px;min-width:0}
@@ -463,6 +471,12 @@ body{overflow-wrap:break-word}
 <p class="lead">Cada coisa que já acontece fora da plataforma entra por conexão. Escolha um momento do dia e veja o que entra sozinho, onde cai e em que situação essa conexão está hoje.</p>
 <div class="row" style="gap:6px" id="its"></div>
 <div class="cd" id="itout" style="border-color:var(--au)" aria-live="polite"></div>
+<h3 class="h2" style="font-size:clamp(20px,2.6vw,28px);margin-top:10px">O documento de rotina sai pronto.</h3>
+<p class="lead">Escolha o documento e o cliente. O gerador usa o modelo do escritório e preenche com o cadastro. O que está em dourado veio da plataforma.</p>
+<div class="sg">
+<div class="cd" id="gdc"></div>
+<div class="doc" id="gdp" aria-live="polite"></div>
+</div>
 <div class="sg sg2">
 <div class="cd" id="itl"></div>
 <div class="cd" id="itb"></div>
@@ -531,9 +545,9 @@ $('temas').addEventListener('click',(e)=>{const b=e.target.closest('[data-tema]'
 
 /* entrega e ganho */
 function rGan(ev,rp,h){const dep=D.length,tl=D.reduce((a,d)=>a+d.subs.length,0);
-$('egl').innerHTML=[['Uma plataforma só, com a marca MA',dep+' departamentos e '+tl+' telas de trabalho. O que um registra alimenta o outro.'],['A base de respostas do escritório','Cada resposta sua fica guardada com o resultado que teve e volta para quem atende.'],['Comercial do evento ao contrato','WhatsApp do escritório, SDRs e closers na mesma tela, com a origem de cada contato.'],['Calculadoras de 2027','Seis contas prontas para a reunião. Mudou a regra, nós atualizamos.'],['Financeiro que confere sozinho','Extrato lido direto do banco, baixa automática e cobrança em sequência.'],['Portal do cliente e casa da DPD','Aplicativo com a sua marca e área própria para a comunidade.'],['Implantação e acompanhamento','Entramos em ondas, migramos os dados e seguimos junto a cada mudança.']].map((x,i)=>'<div class="ei"><span>'+(i+1)+'</span><div><b>'+x[0]+'</b><p>'+x[1]+'</p></div></div>').join('');
+$('egl').innerHTML=[['Uma plataforma só, com a marca MA',dep+' departamentos e '+tl+' telas de trabalho. O que um registra alimenta o outro.'],['A base de respostas do escritório','Cada resposta sua fica guardada com o resultado que teve e volta para quem atende.'],['Comercial do evento ao contrato, com SDR','SDR da plataforma dá a primeira resposta, qualifica e agenda. Os seus SDRs e closers seguem na mesma tela, com a origem de cada contato.'],['Gerador de documentos','Procuração, declaração e contrato saem do modelo do escritório, preenchidos com o cadastro e prontos para assinatura online.'],['Tudo conectado','WhatsApp, agendas online, assinador, Plaud nas reuniões, Open Finance e material de palestra com captação de contatos.'],['Calculadoras de 2027','Seis contas prontas para a reunião. Mudou a regra, nós atualizamos.'],['Financeiro que confere sozinho','Extrato lido direto do banco, baixa automática e cobrança em sequência.'],['Portal do cliente e casa da DPD','Aplicativo com a sua marca e área própria para a comunidade.'],['Implantação e acompanhamento','Entramos em ondas, migramos os dados e seguimos junto a cada mudança.']].map((x,i)=>'<div class="ei"><span>'+(i+1)+'</span><div><b>'+x[0]+'</b><p>'+x[1]+'</p></div></div>').join('');
 $('egr').innerHTML=[[num(ev)+' h','por ano de volta na sua agenda'],[num(rp),'casos por semana deixam de subir para você'],['7→1','ferramentas viram uma tela só']].map((x)=>'<div class="gi"><div class="gn">'+x[0]+'</div><div class="gl">'+x[1]+'</div></div>').join('');
-$('egq').innerHTML=['Você sabe qual palestra fechou contrato, com número.','A carteira inteira é recalculada quando a regra muda.','O método passa a ser do escritório, e não só da sua cabeça.','A equipe decide o que já foi decidido, sem esperar você.'].map((x)=>'<div class="gq">'+x+'</div>').join('');
+$('egq').innerHTML=['Você sabe qual palestra fechou contrato, com número.','A carteira inteira é recalculada quando a regra muda.','O método passa a ser do escritório, e não só da sua cabeça.','A equipe decide o que já foi decidido, sem esperar você.','Contato que chega fora do horário não fica sem resposta.','Documento de rotina sai em minutos, sem copiar e colar.'].map((x)=>'<div class="gq">'+x+'</div>').join('');
 $('egc').innerHTML='<div class="lb">O seu ano em casos que sobem</div><div class="cmp"><div class="cr1"><span>Hoje</span><b>'+num(h)+' h</b></div><div class="ct"><i style="width:100%"></i></div><div class="cr1"><span>Com a plataforma</span><b>'+num(h-ev)+' h</b></div><div class="ct"><i class="g" style="width:'+(h>0?Math.max(1.5,(h-ev)/h*100):0)+'%"></i></div></div>'}
 
 /* 2 semana */
@@ -712,13 +726,15 @@ $('conteudo').addEventListener('click',(e)=>{let b;const m=S.mk;if((b=e.target.c
 const ST=[['ja','Já roda em clientes da Melazzo'],['im','Entra nesta implantação'],['te','Depende de um terceiro']];
 const IT=[['08h','Saiu uma intimação','Tribunais','Andamentos e publicações chegam por um provedor de dados dos tribunais.','O prazo nasce na agenda do advogado responsável, ligado ao processo e ao cliente.','te','3'],
 ['09h','Empresário manda áudio','WhatsApp do escritório','Número oficial do escritório, pela plataforma da Meta.','A conversa cai na ficha do cliente e vira pedido com dono. Se já houver resposta parecida, ela aparece para quem atende.','im','1'],
-['10h','Reunião marcada','Agenda','Google ou Microsoft, a que a equipe já usa.','Reunião, audiência e palestra na mesma linha, cada uma ligada ao seu registro.','im','1'],
-['11h','Contrato aprovado','Assinatura eletrônica','O documento sai para assinatura por um serviço de assinatura digital.','Volta assinado para a pasta do cliente e libera o primeiro honorário.','im','2'],
-['14h','Honorário cai na conta','Banco, só leitura','Autorização feita no próprio banco, sem senha na plataforma.','O extrato é lido sozinho, a mensalidade é baixada e o atraso entra na sequência de cobrança.','ja','2'],
+['10h','Reunião marcada','Agendas online','Google ou Microsoft, a que a equipe já usa, mais o link para o cliente escolher o horário.','Reunião, audiência e palestra na mesma linha, cada uma ligada ao seu registro.','im','1'],
+['10h30','Reunião gravada','Plaud','O gravador que a equipe leva para a reunião, ou a gravação da chamada.','A transcrição vira ata, pedidos com dono e, quando faz sentido, resposta guardada na base.','im','1'],
+['11h','Cliente novo fecha','Gerador de documentos e assinador online','Procuração, declaração e contrato saem do modelo do escritório, preenchidos com o cadastro.','O advogado revisa, o cliente assina pelo celular e o documento volta assinado para a pasta, liberando o primeiro honorário.','im','2'],
+['14h','Honorário cai na conta','Open Finance','Leitura do banco autorizada no próprio banco, sem senha na plataforma.','O extrato é lido sozinho, a mensalidade é baixada e o atraso entra na sequência de cobrança.','ja','2'],
 ['15h','Dúvida no aplicativo','Portal do Empresário','Aplicativo com a marca MA nas lojas da Apple e do Google.','A dúvida do cliente vira pedido para a equipe e sinal para a pauta de conteúdo.','ja','4'],
-['16h','Palestra em evento','QR da palestra','Código próprio de cada evento.','O contato entra no Comercial com a origem marcada e prazo de primeira resposta.','im','1'],
-['18h','Vídeo publicado','Instagram','Conta profissional conectada.','Alcance e publicações no painel, ao lado dos contatos que cada tema gerou.','im','2']];
-const IX=[['AdvBox','Carga do histórico e 60 dias em paralelo','te','3'],['Cobrança por Pix e boleto','Aviso e baixa em sequência','im','2'],['Nota fiscal de serviço','Emitida a partir do honorário recebido','im','2'],['Avisos por e-mail','Resumo diário e alerta do que é grave','ja','1'],['Consulta de CNPJ e de marca','Cadastro do cliente e Vigia de Marca','im','2'],['Gravação de reunião','Ata e pedidos saem da transcrição','im','1']];
+['16h','Palestra em evento','Material de palestra com captação','Apresentação no padrão MA, QR próprio do evento e página para o empresário deixar o contato e baixar o material.','O contato entra no Comercial com o evento de origem e prazo de primeira resposta.','im','1'],
+['18h','Vídeo publicado','Instagram','Conta profissional conectada.','Alcance e publicações no painel, ao lado dos contatos que cada tema gerou.','im','2'],
+['21h','Contato chega fora do horário','SDR da plataforma no WhatsApp','Atendimento automático com o roteiro do escritório, identificado como assistente.','Primeira resposta na hora, perguntas de qualificação e horário proposto. De manhã o seu SDR pega a conversa pronta e segue.','im','1']];
+const IX=[['AdvBox','Carga do histórico e 60 dias em paralelo','te','3'],['Cobrança por Pix e boleto','Aviso e baixa em sequência','im','2'],['Nota fiscal de serviço','Emitida a partir do honorário recebido','im','2'],['Avisos por e-mail','Resumo diário e alerta do que é grave','ja','1'],['Consulta de CNPJ e de marca','Cadastro do cliente e Vigia de Marca','im','2'],['Modelos de documento','Declarações, procurações e contratos do escritório','im','2']];
 if(S.it==null)S.it=0;
 const stn=(k)=>ST.find((x)=>x[0]===k)[1];
 function rIt(){$('its').innerHTML=IT.map((x,i)=>'<button class="tab hr'+(i===S.it?' on':'')+'" data-it="'+i+'" aria-pressed="'+(i===S.it)+'"><em>'+x[0]+'</em>'+x[1]+'</button>').join('');const x=IT[S.it];
@@ -727,6 +743,17 @@ const all=IT.map((x)=>[x[2],x[4],x[5],x[6]]).concat(IX);
 $('itl').innerHTML='<div class="lb">Todas as conexões</div><div class="sgl">'+all.map((a)=>'<div class="sgi"><div><b>'+a[0]+'</b>'+(a[1].length<60?'<small>'+a[1]+'</small>':'')+'</div><span class="bd '+a[2]+'">onda '+a[3]+'</span></div>').join('')+'</div>';
 $('itb').innerHTML='<div class="lb">Em que pé cada uma está</div><div class="cmp">'+ST.map((t)=>{const n=all.filter((a)=>a[2]===t[0]).length;return'<div class="cr1"><span><i class="dt '+t[0]+'"></i>'+t[1]+'</span><b>'+n+'</b></div><div class="ct"><i class="b'+t[0]+'" style="width:'+(n/all.length*100)+'%"></i></div>'}).join('')+'</div><p class="mu" style="font-size:13.5px;margin-top:16px">Tribunais e AdvBox são as duas que não dependem só de nós. Por isso o contencioso entra por último e roda em dobro por 60 dias.</p>'}
 $('its').addEventListener('click',(e)=>{const b=e.target.closest('[data-it]');if(b){S.it=+b.dataset.it;rIt()}});
+
+/* gerador de documentos */
+const GC=[['Rede Sabor da Orla Ltda','00.000.000/0001-00','João Pessoa/PB','sócio administrador','4 unidades · 96 colaboradores'],['Marmitaria Sol Nascente Ltda','11.111.111/0001-11','Cabedelo/PB','sócia administradora','1 unidade · 8 colaboradores'],['Brasa Burger Ltda','22.222.222/0001-22','João Pessoa/PB','sócio administrador','2 unidades · 14 colaboradores']];
+const GD=[['Procuração','PROCURAÇÃO',(c)=>'OUTORGANTE: {'+c[0]+'}, inscrita no CNPJ sob o nº {'+c[1]+'}, com sede em {'+c[2]+'}, neste ato representada por seu {'+c[3]+'}.|OUTORGADA: MA Advocacia, por seus advogados.|PODERES: os da cláusula geral para o foro, para representar a outorgante nas esferas {trabalhista e tributária}, conforme o contrato de honorários {vigente no cadastro}.'],
+['Declaração','DECLARAÇÃO',(c)=>'{'+c[0]+'}, inscrita no CNPJ sob o nº {'+c[1]+'}, por seu {'+c[3]+'}, declara, para os devidos fins, que mantém contrato de assessoria jurídica mensal com a MA Advocacia desde {a data do cadastro}.|Declara ainda que os dados de operação informados ({'+c[4]+'}) correspondem à realidade nesta data.'],
+['Contrato de honorários','CONTRATO DE ASSESSORIA JURÍDICA MENSAL',(c)=>'CONTRATANTE: {'+c[0]+'}, CNPJ {'+c[1]+'}, {'+c[2]+'}.|OBJETO: assessoria preventiva nas frentes {trabalhista e tributária}, com o escopo do plano {escolhido na proposta comercial}.|HONORÁRIOS: {valor e vencimento da proposta aceita}, com reajuste anual.|ATENDIMENTO: pelo Portal do Empresário e pelo WhatsApp do escritório.'],
+['Aditivo de jornada','ADITIVO AO CONTRATO DE TRABALHO',(c)=>'EMPREGADORA: {'+c[0]+'}, CNPJ {'+c[1]+'}.|EMPREGADO: {um por colaborador, puxado da Pasta de Prova}.|As partes ajustam a jornada para a escala {gerada no Montador 5x2}, a partir de {a data definida com o dono}, mantidas as demais condições.']];
+if(S.gd==null){S.gd=0;S.gc=0}
+function rGd(){$('gdc').innerHTML='<div class="lb">Documento</div><div class="row" style="gap:6px;margin-top:8px">'+GD.map((d,i)=>'<button class="pill'+(i===S.gd?' on':'')+'" data-gd="'+i+'" style="font-size:13px;padding:8px 12px">'+d[0]+'</button>').join('')+'</div><div class="lb" style="margin-top:16px">Cliente</div><div class="row" style="gap:6px;margin-top:8px">'+GC.map((c,i)=>'<button class="pill'+(i===S.gc?' on':'')+'" data-gc="'+i+'" style="font-size:13px;padding:8px 12px">'+c[0].replace(' Ltda','')+'</button>').join('')+'</div><div class="wk" style="margin-top:16px">'+[['1','Sai do modelo do escritório','Os seus modelos, com a sua redação.'],['2','Preenche com o cadastro','Sem copiar e colar, sem erro de CNPJ.'],['3','O advogado revisa e aprova','Nada sai sem um responsável.'],['4','Assinatura online','O cliente assina pelo celular.'],['5','Volta para a pasta do cliente','Com data, versão e quem aprovou.']].map((x)=>'<div class="wki" style="grid-template-columns:26px minmax(0,1fr);padding:8px 0"><em style="font-family:Cormorant Garamond,serif;font-size:22px;letter-spacing:0;padding:0;line-height:1">'+x[0]+'</em><div><b style="font-size:14px">'+x[1]+'</b><small>'+x[2]+'</small></div></div>').join('')+'</div>';
+const d=GD[S.gd],c=GC[S.gc];$('gdp').innerHTML='<div class="dch"><span>MA</span><small>Modelo de exemplo · dados fictícios</small></div><h4>'+d[1]+'</h4>'+d[2](c).split('|').map((p)=>'<p>'+p.replace(/\{([^}]+)\}/g,'<mark>$1</mark>')+'</p>').join('')+'<div class="dcf"><span>'+c[2].split('/')[0]+', '+new Date().toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric'})+'</span><i></i><small>assinatura online</small></div>'}
+$('gdc').addEventListener('click',(e)=>{let b;if((b=e.target.closest('[data-gd]')))S.gd=+b.dataset.gd;else if((b=e.target.closest('[data-gc]')))S.gc=+b.dataset.gc;else return;rGd()});
 
 /* 6 hoje e depois */
 const CP=[['AdvBox','Processos, prazos e intimações. Tarefas com pontuação. Quadro de atendimento, financeiro e IA própria.','Gira em torno do processo. Não mostra o cliente de contrato mensal, a sua decisão, a reforma na carteira nem o canal de chegada.','Tudo o que ele faz, em Contencioso, mais os outros nove departamentos. Migra por último e roda em dobro por 60 dias.'],
@@ -755,7 +782,7 @@ function rWv(){$('wvs').innerHTML='<div class="gax"><span></span><div><span>iní
 $('wvs').addEventListener('click',(e)=>{const b=e.target.closest('[data-wv]');if(b){S.wv=+b.dataset.wv;rWv()}});
 
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('abertura').addEventListener('pointermove',(e)=>{const r=e.currentTarget.getBoundingClientRect();e.currentTarget.style.setProperty('--mx',(e.clientX-r.left)+'px');e.currentTarget.style.setProperty('--my',(e.clientY-r.top)+'px')});
-rTema();rSem();rDec();rPlat();rCalc();rMk();rIt();rCp();rWv();spy();
+rTema();rSem();rDec();rPlat();rCalc();rMk();rIt();rGd();rCp();rWv();spy();
 const io=('IntersectionObserver' in window)?new IntersectionObserver((es)=>es.forEach((e)=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08}):null;
 document.querySelectorAll('section').forEach((s,i)=>{if(io&&i>0){s.classList.add('fade');io.observe(s)}});
 if(location.hash&&$(location.hash.slice(1)))setTimeout(()=>go(location.hash.slice(1)),50);
