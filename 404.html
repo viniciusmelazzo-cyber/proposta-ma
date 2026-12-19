@@ -184,6 +184,98 @@ section+section::after{background:linear-gradient(90deg,transparent,#112B4A 18%,
 .legal{border-color:rgba(200,162,92,.2)}
 @media (max-width:640px){.cb{gap:10px;padding:16px 14px 14px}.cl{gap:9px}.cl .qm{font-size:28px}.collab .qn{font-size:21px}.qma{font-size:32px}.ql{font-size:8px;letter-spacing:.2em}.pal{font-size:7px;letter-spacing:.12em;padding:7px 10px}.pal span:nth-child(2),.pal span:nth-child(4){display:none}}
 @media (prefers-reduced-motion:reduce){.fita{animation:none}}
+
+/* ---- distribuição, gráficos, entrega e ganho ---- */
+.lead{max-width:780px;font-size:clamp(16px,1.5vw,19px)}
+.row:has(>.kpi){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.kn{font-size:clamp(26px,3vw,38px)}
+.sg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:18px;align-items:stretch}
+.sg2{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.sg>*{min-width:0}
+.hero{display:flex;flex-direction:column;gap:16px;border-color:var(--au)}
+.big{display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap}
+.big b{font-family:'Cormorant Garamond',serif;font-size:clamp(76px,10vw,132px);line-height:.82;font-weight:600;color:var(--au);font-variant-numeric:tabular-nums}
+.big span{font-size:15px;color:var(--mu);padding-bottom:6px}
+.yr{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(4px,.8vw,10px)}
+.ym span{display:block;font-size:10px;letter-spacing:.1em;color:var(--mu);margin-bottom:4px;text-align:center}
+.ym div{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+.ym i,.lg i{display:block;aspect-ratio:1;border-radius:2px;background:var(--ln);transition:background .25s}
+.ym i.a,.lg i.a{background:var(--au)}.ym i.b,.lg i.b{background:color-mix(in srgb,var(--au) 38%,var(--ln))}
+.lg{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12px;color:var(--mu)}
+.lg span{display:flex;align-items:center;gap:6px}.lg i{width:10px}
+.cmp{display:flex;flex-direction:column;gap:6px;margin-top:12px}
+.cr1{display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:13px;color:var(--mu);margin-top:6px}
+.cr1 b{color:var(--tx);font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ct{height:16px;border-radius:8px;background:color-mix(in srgb,var(--ln) 60%,transparent);overflow:hidden}
+.ct i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,color-mix(in srgb,var(--au) 55%,var(--ln)),var(--au));transition:width .45s cubic-bezier(.2,.7,.2,1)}
+.ct i.g{background:linear-gradient(90deg,color-mix(in srgb,var(--ok) 60%,var(--ln)),var(--ok))}
+.dif{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid var(--ln)}
+.dif b{font-family:'Cormorant Garamond',serif;font-size:44px;line-height:.9;color:var(--ok);font-weight:600}
+.dif span{font-size:13px;color:var(--mu)}
+.rg{display:flex;align-items:center;gap:16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--ln)}
+.ring{flex:none;width:84px;height:84px;border-radius:50%;display:grid;place-items:center;transition:background .3s}
+.ring div{width:62px;height:62px;border-radius:50%;background:var(--pn);display:grid;place-items:center}
+.ring b{font-size:17px}
+.rg p{font-size:14px}
+.prg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:8px 18px}
+.prg span{display:block;font-size:11.5px;color:var(--mu);margin-top:4px}
+.pt{position:relative;height:6px;border-radius:3px;background:var(--ln)}
+.pt i{display:block;height:100%;border-radius:3px;background:var(--au);transition:width .45s}
+.pt i.g{background:var(--ok)}
+.pt u{position:absolute;left:85%;top:-3px;width:2px;height:12px;background:var(--tx);opacity:.55}
+.eg{display:grid;grid-template-columns:1fr 1fr;border-radius:20px;overflow:hidden;border:1px solid rgba(200,162,92,.4);box-shadow:0 40px 80px -44px rgba(0,0,0,.9)}
+.egl,.egr{padding:clamp(20px,3vw,34px);display:flex;flex-direction:column;gap:14px;min-width:0}
+.egl{background:linear-gradient(160deg,#0f2440,#0A192F 70%)}
+.egr{background:linear-gradient(200deg,#1d1a17,#121110 70%);border-left:1px solid rgba(200,162,92,.4)}
+.egh{display:flex;align-items:center;gap:14px;padding-bottom:6px}
+.egh .qm{font-size:34px}.egh .qma{font-size:38px}
+.egt{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,2.4vw,28px);line-height:1.1;margin-top:2px}
+.ei{display:grid;grid-template-columns:30px 1fr;gap:12px;padding:11px 0;border-top:1px solid rgba(255,255,255,.08)}
+.ei>span{font-family:'Cormorant Garamond',serif;font-size:26px;line-height:1;color:#C8A25C}
+.ei b{font-size:15px;font-weight:600}.ei p{font-size:13px;color:var(--mu);margin-top:2px}
+.gg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.gi{padding:16px;border-radius:14px;border:1px solid rgba(201,169,106,.35);background:rgba(201,169,106,.06)}
+.gn{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,4.6vw,60px);line-height:.9;font-weight:600;white-space:nowrap;background:linear-gradient(180deg,#f8ecd0,#c9a96a);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.gl{font-size:13px;color:var(--mu);margin-top:8px}
+.gq{position:relative;padding:10px 0 10px 22px;border-top:1px solid rgba(255,255,255,.08);font-size:14.5px}
+.gq::before{content:'';position:absolute;left:2px;top:17px;width:9px;height:5px;border-left:2px solid var(--ok);border-bottom:2px solid var(--ok);transform:rotate(-45deg)}
+.hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.hub figure{margin:0;padding:14px;border-radius:14px;background:var(--pn);border:1px solid var(--ln);box-shadow:0 22px 40px -28px rgba(70,50,20,.45)}
+.hub figure+figure{border-color:var(--au)}
+.hub svg{display:block;width:100%;max-width:440px;margin:0 auto;height:auto;overflow:visible}
+.hub figcaption{text-align:center;font-size:13px;color:var(--mu);margin-top:4px}
+.hub figcaption b{color:var(--tx);margin-right:6px;text-transform:uppercase;letter-spacing:.12em;font-size:11px}
+.hl{stroke:var(--ln);stroke-width:1.5;transition:stroke .2s}.hl.on{stroke:var(--au);stroke-width:2.5}
+.hn{fill:var(--pn);stroke:var(--mu);stroke-width:1.5;transition:fill .2s}.hn.on{fill:var(--au);stroke:var(--au)}
+.ht{font-size:11.5px;fill:var(--mu)}.ht.on{fill:var(--tx);font-weight:600}
+.hc{fill:var(--tx)}.hp{fill:var(--au)}
+.hx{fill:var(--pn);font-size:13px;font-weight:600}.hy{font-size:12px}
+.gan{display:flex;flex-direction:column;gap:6px}
+.gax,.gt{display:grid;grid-template-columns:minmax(170px,250px) minmax(0,1fr);gap:14px;align-items:center}
+.gax div{display:flex;justify-content:space-between;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mu)}
+.gt{background:none;border:1px solid transparent;border-radius:12px;padding:10px 12px;color:var(--tx);text-align:left;min-height:56px;transition:border-color .15s,background .15s}
+.gt:hover{border-color:var(--ln)}.gt.on{border-color:var(--au);background:var(--pn)}
+.gl2{display:grid;grid-template-columns:30px 1fr;column-gap:10px;align-items:center}
+.gl2 em{grid-row:span 2;font-family:'Cormorant Garamond',serif;font-style:normal;font-size:34px;line-height:1;color:var(--au)}
+.gl2 b{font-size:14.5px;font-weight:600}.gl2 small{font-size:12px;color:var(--mu)}
+.gtr{position:relative;display:block;height:22px;border-radius:11px;background:repeating-linear-gradient(90deg,transparent 0 calc(100%/3 - 1px),var(--ln) calc(100%/3 - 1px) calc(100%/3))}
+.gtr i{position:absolute;top:3px;bottom:3px;border-radius:8px;background:color-mix(in srgb,var(--au) 45%,var(--ln));transition:background .2s}
+.gt.on .gtr i{background:linear-gradient(90deg,#8f6f35,#e3c88f);box-shadow:0 0 18px rgba(201,169,106,.55)}
+.w3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:12px}
+.w3>div{padding:4px 20px}.w3>div:first-child{padding-left:0}.w3>div+div{border-left:1px solid var(--ln)}
+.w3 p{font-size:15px;margin-top:6px}
+.w3 .wg p{font-size:17px;font-weight:500}
+@media (max-width:900px){.sg,.sg2{grid-template-columns:minmax(0,1fr)}.eg{grid-template-columns:minmax(0,1fr)}.egr{border-left:0;border-top:1px solid rgba(200,162,92,.4)}.w3{grid-template-columns:minmax(0,1fr)}.w3>div{padding:12px 0}.w3>div+div{border-left:0;border-top:1px solid var(--ln)}}
+@media (max-width:640px){.gax{display:none}.gt{grid-template-columns:minmax(0,1fr);gap:8px}.gtr{height:14px}.gtr i{top:2px;bottom:2px}.big b{font-size:84px}.yr{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:10px}.rg{align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){.ct i,.pt i,.ym i{transition:none}}
+.lks{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.lks .gh{display:inline-flex;align-items:center;text-decoration:none;font-size:14px;color:var(--tx)!important}.selo a{color:#c9a96a;text-decoration:none}.selo a:hover{text-decoration:underline}
+.big{margin:10px 0 14px}.big b{line-height:.9}
+#semk{grid-template-columns:repeat(3,minmax(0,1fr))}#semk .kn{font-size:clamp(22px,2.2vw,30px)}#semk .cd{padding:16px}
+#semp{display:flex;flex-direction:column}#semp .rg{margin-top:auto;border-top:0;padding-top:18px}
+.gg{grid-template-columns:repeat(3,minmax(0,1fr))}.gn{font-size:clamp(34px,3.6vw,50px)}.gi{padding:14px}
+.egr{justify-content:flex-start}.egc{margin-top:auto;padding:16px;border-radius:14px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.02)}
+@media (max-width:520px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}.gi:last-child{grid-column:1/-1}#semk{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:901px){#cparams{position:sticky;top:84px}}
 html{-webkit-text-size-adjust:100%}
 body{overflow-wrap:break-word}
 .prm{flex-wrap:wrap}.prm>div:first-child{flex:1 1 120px;min-width:0}
@@ -214,8 +306,28 @@ body{overflow-wrap:break-word}
 <h1 class="h1">O advogado não é bombeiro.<br><span class="gold">A sócia também não.</span></h1>
 <p class="lead">Dra. Mariana, você ensina o empresário a parar de apagar incêndio e a documentar. Viemos propor a mesma estrutura para o seu escritório: uma plataforma só, com a sua marca, onde cada departamento trabalha e o comando fica ao vivo na sua mão.</p>
 <p class="lead">Isto não é um PDF. É para clicar. Leva uns dez minutos.</p>
-<div class="row"><button class="btn" data-go="pesquisa">Começar</button><button class="gh" data-go="plataforma">Ir direto para a plataforma</button></div>
+<div class="row"><button class="btn" data-go="entrega">Começar</button><button class="gh" data-go="plataforma">Ir direto para a plataforma</button></div>
 <p class="note">Proposta, plataforma e demonstração são de autoria da Melazzo Consultoria Empresarial Ltda, CNPJ 57.460.598/0001-19. Clientes, pessoas e números das telas são exemplo.</p>
+</section>
+
+<section id="entrega">
+<div class="lb">Em uma tela</div>
+<h2 class="h2">O que a Melazzo entrega. <span class="gold">O que a MA ganha.</span></h2>
+<p class="lead">O resumo antes dos detalhes. Os números da direita são seus: mudam com as respostas que você der no capítulo 2.</p>
+<div class="eg">
+<div class="egl">
+<div class="egh"><span class="qm"><svg class="mz" viewBox="0 0 617 560" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 560V0h165l142 297 12-20L459 0h150l-48 87-3 12 6-5 49-90 4-4v560H438V341l93-167v-5l-2-1-5 2-213 390z"/></svg></span><div><div class="lb">A entrega</div><div class="egt">O que a Melazzo constrói e mantém</div></div></div>
+<div id="egl"></div>
+</div>
+<div class="egr">
+<div class="egh"><span class="qma">MA</span><div><div class="lb">O ganho</div><div class="egt">O que muda no seu escritório</div></div></div>
+<div class="gg" id="egr"></div>
+<div id="egq"></div>
+<div class="egc" id="egc"></div>
+<p class="note">Estimativa feita com os números que você ajustar. Os números reais do escritório entram na imersão.</p>
+</div>
+</div>
+<button class="btn next" data-go="pesquisa">Seguir: o que lemos antes de vir</button>
 </section>
 
 <section id="pesquisa" data-n="1">
@@ -238,9 +350,13 @@ body{overflow-wrap:break-word}
 <div class="lb">2 · A sua semana, em número</div>
 <h2 class="h2">Quanto do seu ano vai em pergunta que já tinha resposta?</h2>
 <p class="lead">Os três números abaixo são chute nosso. Ajuste para os seus. O resultado acompanha você até a última tela.</p>
-<div class="row" style="align-items:flex-start">
-<div class="cd" style="flex:2 1 340px" id="semp"></div>
-<div style="flex:3 1 420px;display:flex;flex-direction:column;gap:14px">
+<div class="sg">
+<div class="cd" id="semp"></div>
+<div class="cd hero" id="semh" aria-live="polite"></div>
+</div>
+<div class="sg sg2">
+<div class="cd" id="semc"></div>
+<div style="display:flex;flex-direction:column;gap:14px;min-width:0">
 <div class="row" id="semk"></div>
 <div class="cd" style="border-color:var(--au)"><div class="lb">Leitura</div><p id="seml" style="margin-top:6px"></p></div>
 </div>
@@ -260,7 +376,7 @@ body{overflow-wrap:break-word}
 </div>
 <p class="lead">Experimente. Escolha um pedido que chegou hoje.</p>
 <div class="row" style="gap:6px" id="dms"></div>
-<div class="cd" style="max-width:820px;display:flex;flex-direction:column;gap:14px" id="dec" aria-live="polite"></div>
+<div class="cd" style="display:flex;flex-direction:column;gap:14px" id="dec" aria-live="polite"></div>
 <p class="note">Sem caso parecido, o pedido sobe para você. A sua resposta entra na base como primeiro teste. Caminho que para de funcionar volta para a sua revisão.</p>
 <button class="btn next" data-go="plataforma">Seguir: a plataforma inteira</button>
 </section>
@@ -294,6 +410,7 @@ body{overflow-wrap:break-word}
 <h2 class="h2">Sete ferramentas e a sua memória. Ou uma tela.</h2>
 <p class="lead">Nenhuma ferramenta de hoje é ruim. O problema é que nenhuma conversa com a outra, e quem faz a ligação é você. Clique em cada uma.</p>
 <div class="row" style="gap:10px" id="cps"></div>
+<div class="hub" id="hub" aria-hidden="true"></div>
 <div class="row" id="cpout" aria-live="polite"></div>
 <button class="btn next" data-go="proposta">Seguir: como entra</button>
 </section>
@@ -302,7 +419,7 @@ body{overflow-wrap:break-word}
 <div class="lb">7 · Como entra</div>
 <h2 class="h2">Compramos o seu desafio, não vendemos um sistema.</h2>
 <p class="lead">O compromisso é resolver o que trava hoje e o que aparecer no caminho, a cada mudança de lei ou de tamanho. Entra em ondas. Cada onda funciona sozinha, e a seguinte só começa se a anterior entregou o número combinado.</p>
-<div class="row" style="gap:10px" id="wvs"></div>
+<div class="gan" id="wvs"></div>
 <div class="cd" id="wvout" style="border-color:var(--au)" aria-live="polite"></div>
 <div class="row">
 <div class="cd" style="flex:1 1 300px;border-color:var(--al)"><div class="lb" style="color:var(--al)">O que é novo para nós</div><p style="font-size:14px;margin-top:6px">É o nosso primeiro escritório de advocacia. A ligação com os tribunais será contratada de um provedor especializado. Por isso o contencioso entra por último e roda em dobro com o AdvBox por 60 dias.</p></div>
@@ -312,16 +429,16 @@ body{overflow-wrap:break-word}
 <div class="cd" style="border-color:var(--au);display:flex;flex-direction:column;gap:8px"><div class="lb">O primeiro número</div><p id="fim" style="font-size:17px"></p></div>
 <h3 class="h2" style="margin-top:12px">Faz sentido para você?</h3>
 <p class="lead">Se fizer, o próximo passo é a imersão de três semanas. Valores entram depois dela, com o escopo que você aprovar.</p>
-<div class="cd assin"><span class="qm"><svg class="mz" viewBox="0 0 617 560" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 560V0h165l142 297 12-20L459 0h150l-48 87-3 12 6-5 49-90 4-4v560H438V341l93-167v-5l-2-1-5 2-213 390z"/></svg></span><div style="flex:1 1 260px;min-width:0"><div class="lb">Quem propõe</div><div class="qn">Melazzo Consultoria</div><p style="font-size:14px;margin-top:6px">Melazzo Consultoria Empresarial Ltda<br>CNPJ 57.460.598/0001-19<br>Av. Bélgica, 375, Tibery · Uberlândia/MG · CEP 38405-030</p></div><div style="flex:1 1 220px;min-width:0"><div class="lb">Fale com</div><p style="font-size:15px;margin-top:6px"><b>Vinícius Melazzo</b><br><a href="mailto:vinicius@melazzo.co">vinicius@melazzo.co</a><br><a href="mailto:contato@melazzo.co">contato@melazzo.co</a><br><a href="https://wa.me/message/54OL2YNNO4DHG1" target="_blank" rel="noopener">(34) 9 9228-2778 · WhatsApp</a><br><a href="https://melazzo.co" target="_blank" rel="noopener">melazzo.co</a></p></div></div>
+<div class="cd assin"><span class="qm"><svg class="mz" viewBox="0 0 617 560" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 560V0h165l142 297 12-20L459 0h150l-48 87-3 12 6-5 49-90 4-4v560H438V341l93-167v-5l-2-1-5 2-213 390z"/></svg></span><div style="flex:1 1 260px;min-width:0"><div class="lb">Quem propõe</div><div class="qn">Melazzo Consultoria</div><p style="font-size:14px;margin-top:6px">Melazzo Consultoria Empresarial Ltda<br>CNPJ 57.460.598/0001-19<br>Uberlândia/MG</p></div><div style="flex:1 1 220px;min-width:0"><div class="lb">Fale com</div><p style="font-size:15px;margin-top:6px"><b>Vinícius Melazzo</b><br><a href="mailto:vinicius@melazzo.co">vinicius@melazzo.co</a><br><a href="mailto:contato@melazzo.co">contato@melazzo.co</a><br><a href="https://wa.me/message/54OL2YNNO4DHG1" target="_blank" rel="noopener">(34) 9 9228-2778 · WhatsApp</a><br></p><div class="lks"><a class="gh" href="https://melazzo.co" target="_blank" rel="noopener">Site · melazzo.co</a><a class="gh" href="https://melazzo.co/cartao" target="_blank" rel="noopener">Cartão digital · melazzo.co/cartao</a></div></div></div>
 <div class="cd legal"><div class="lb">Autoria e uso deste material</div><p>Esta proposta, o conceito da plataforma, as telas, os textos, as calculadoras e o plano de implantação são de autoria e propriedade da Melazzo Consultoria Empresarial Ltda, CNPJ 57.460.598/0001-19. O material é apresentado à MA Advocacia em caráter reservado, só para avaliação da proposta. Não pode ser copiado, repassado a terceiros nem usado para desenvolver solução igual ou parecida sem autorização por escrito da Melazzo. A marca MA aparece nas telas apenas para mostrar como a plataforma ficaria em uso. © 2026 Melazzo Consultoria Empresarial Ltda.</p></div>
 <p class="note">Clientes, pessoas e números das telas são exemplo. Regras de 2027 conferidas em dezembro de 2026, a validar no texto oficial.</p>
 </section>
 
-<div class="selo" role="contentinfo"><svg class="mz" viewBox="0 0 617 560" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 560V0h165l142 297 12-20L459 0h150l-48 87-3 12 6-5 49-90 4-4v560H438V341l93-167v-5l-2-1-5 2-213 390z"/></svg><span><b>Melazzo Consultoria<span class="s0"> Empresarial Ltda</span></b><span class="s1"> · CNPJ 57.460.598/0001-19</span><span class="s2"> · proposta e demonstração de autoria da Melazzo</span></span></div>
+<div class="selo" role="contentinfo"><svg class="mz" viewBox="0 0 617 560" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 560V0h165l142 297 12-20L459 0h150l-48 87-3 12 6-5 49-90 4-4v560H438V341l93-167v-5l-2-1-5 2-213 390z"/></svg><span><b>Melazzo Consultoria<span class="s0"> Empresarial Ltda</span></b><span class="s1"> · CNPJ 57.460.598/0001-19</span><span class="s2"> · <a href="https://melazzo.co" target="_blank" rel="noopener">melazzo.co</a> · <a href="https://melazzo.co/cartao" target="_blank" rel="noopener">cartão</a></span></span></div>
 
 <script>
 const $=(i)=>document.getElementById(i);
-const CH=[['abertura','Início'],['pesquisa','O que lemos'],['semana','Sua semana'],['decisao','Problema repetido'],['plataforma','Plataforma'],['calculadoras','Calculadoras'],['hoje-e-depois','Hoje e depois'],['proposta','Como entra']];
+const CH=[['abertura','Início'],['entrega','Entrega e ganho'],['pesquisa','O que lemos'],['semana','Sua semana'],['decisao','Problema repetido'],['plataforma','Plataforma'],['calculadoras','Calculadoras'],['hoje-e-depois','Hoje e depois'],['proposta','Como entra']];
 const S=Object.assign({tema:0,casos:9,min:15,pct:70,dec:0,d:0,s:0,cp:0,wv:0,calc:{}},(function(){try{return JSON.parse(sessionStorage.getItem('ma')||'{}')}catch(e){return {}}})());
 addEventListener('pagehide',()=>{try{sessionStorage.setItem('ma',JSON.stringify(S))}catch(e){}});
 const num=(x,d)=>x.toLocaleString('pt-BR',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
@@ -346,11 +463,24 @@ const T=[['Trabalhista preventivo',78,'É o centro do seu conteúdo e da sua car
 function rTema(){$('temas').innerHTML=T.map((t,i)=>'<button class="br'+(i===S.tema?' on':'')+'" data-tema="'+i+'" aria-pressed="'+(i===S.tema)+'"><span>'+t[0]+'</span><span><i style="width:'+(t[1]/78*100)+'%"></i></span><b>'+t[1]+'</b></button>').join('');const t=T[S.tema];$('temaout').innerHTML='<div class="lb">'+t[0]+' · '+t[1]+' legendas</div><p style="font-size:17px;font-style:italic">'+t[2]+'</p><div class="lb" style="color:var(--mu);margin-top:6px">Virou</div><p style="font-size:15px">'+t[3]+'</p>'}
 $('temas').addEventListener('click',(e)=>{const b=e.target.closest('[data-tema]');if(b){S.tema=+b.dataset.tema;rTema()}});
 
+/* entrega e ganho */
+function rGan(ev,rp,h){const dep=D.length,tl=D.reduce((a,d)=>a+d.subs.length,0);
+$('egl').innerHTML=[['Uma plataforma só, com a marca MA',dep+' departamentos e '+tl+' telas de trabalho. O que um registra alimenta o outro.'],['A base de respostas do escritório','Cada resposta sua fica guardada com o resultado que teve e volta para quem atende.'],['Comercial do evento ao contrato','WhatsApp do escritório, SDRs e closers na mesma tela, com a origem de cada contato.'],['Calculadoras de 2027','Seis contas prontas para a reunião. Mudou a regra, nós atualizamos.'],['Financeiro que confere sozinho','Extrato lido direto do banco, baixa automática e cobrança em sequência.'],['Portal do cliente e casa da DPD','Aplicativo com a sua marca e área própria para a comunidade.'],['Implantação e acompanhamento','Entramos em ondas, migramos os dados e seguimos junto a cada mudança.']].map((x,i)=>'<div class="ei"><span>'+(i+1)+'</span><div><b>'+x[0]+'</b><p>'+x[1]+'</p></div></div>').join('');
+$('egr').innerHTML=[[num(ev)+' h','por ano de volta na sua agenda'],[num(rp),'casos por semana deixam de subir para você'],['7→1','ferramentas viram uma tela só']].map((x)=>'<div class="gi"><div class="gn">'+x[0]+'</div><div class="gl">'+x[1]+'</div></div>').join('');
+$('egq').innerHTML=['Você sabe qual palestra fechou contrato, com número.','A carteira inteira é recalculada quando a regra muda.','O método passa a ser do escritório, e não só da sua cabeça.','A equipe decide o que já foi decidido, sem esperar você.'].map((x)=>'<div class="gq">'+x+'</div>').join('');
+$('egc').innerHTML='<div class="lb">O seu ano em casos que sobem</div><div class="cmp"><div class="cr1"><span>Hoje</span><b>'+num(h)+' h</b></div><div class="ct"><i style="width:100%"></i></div><div class="cr1"><span>Com a plataforma</span><b>'+num(h-ev)+' h</b></div><div class="ct"><i class="g" style="width:'+(h>0?Math.max(1.5,(h-ev)/h*100):0)+'%"></i></div></div>'}
+
 /* 2 semana */
 const SP=[['casos','Casos que sobem para você por semana',1,''],['min','Minutos por caso, com a interrupção',5,' min'],['pct','Quantos já tinham resposta sua',5,'%']];
 function rSem(){$('semp').innerHTML='<div class="lb">Ajuste para os seus números</div>'+SP.map((p)=>'<div class="prm"><div>'+p[1]+'</div><div style="display:flex;align-items:center;gap:8px;flex:none"><button class="st" data-sem="'+p[0]+'" data-d="-'+p[2]+'" aria-label="Diminuir '+p[1]+'">−</button><div class="pv">'+S[p[0]]+p[3]+'</div><button class="st" data-sem="'+p[0]+'" data-d="'+p[2]+'" aria-label="Aumentar '+p[1]+'">+</button></div></div>').join('');
 const ano=S.casos*48,h=ano*S.min/60,ev=h*S.pct/100;
-$('semk').innerHTML=[[num(ano),'interrupções por ano'],[num(h)+' h','do seu ano em casos que sobem'],[num(ev)+' h','em pergunta que já tinha resposta'],[num(ev/8,1),'dias inteiros de trabalho']].map((k)=>'<div class="cd kpi"><div class="kn">'+k[0]+'</div><div class="mu" style="font-size:13px">'+k[1]+'</div></div>').join('');
+const dias=ev/8,dn=Math.min(240,Math.round(dias)),dt=Math.min(240,Math.max(dn,Math.round(h/8))),rp=Math.round(S.casos*S.pct/100),MS='JFMAMJJASOND';
+let yr='';for(let m=0;m<12;m++){yr+='<div class="ym"><span>'+MS[m]+'</span><div>';for(let d=0;d<20;d++){const i=m*20+d;yr+='<i'+(i<dn?' class="a"':i<dt?' class="b"':'')+'></i>'}yr+='</div></div>'}
+$('semh').innerHTML='<div class="lb">O que isso soma em um ano</div><div class="big"><b>'+num(dias,1)+'</b><span>dias inteiros de trabalho<br>respondendo o que você já respondeu</span></div><div class="yr" role="img" aria-label="'+num(dias,1)+' de 240 dias úteis do ano">'+yr+'</div><div class="lg"><span><i class="a"></i>pergunta que já tinha resposta</span><span><i class="b"></i>caso que precisava de você</span><span><i></i>resto dos 240 dias úteis</span></div>';
+$('semc').innerHTML='<div class="lb">Horas por ano em casos que sobem</div><div class="cmp"><div class="cr1"><span>Hoje</span><b>'+num(h)+' h</b></div><div class="ct"><i style="width:100%"></i></div><div class="cr1"><span>Com a base de respostas</span><b>'+num(h-ev)+' h</b></div><div class="ct"><i class="g" style="width:'+(h>0?Math.max(1.5,(h-ev)/h*100):0)+'%"></i></div></div><div class="dif"><b>'+num(ev)+' h</b><span>de volta por ano, se a pergunta repetida parar de subir</span></div>';
+$('semp').insertAdjacentHTML('beforeend','<div class="rg"><div class="ring" style="background:conic-gradient(var(--au) '+S.pct+'%,var(--ln) 0)"><div><b>'+S.pct+'%</b></div></div><p>De cada <b>'+S.casos+'</b> casos que sobem por semana, <b>'+rp+'</b> já tinham resposta sua.</p></div>');
+rGan(ev,rp,h);
+$('semk').innerHTML=[[num(ano),'interrupções por ano'],[num(h)+' h','do seu ano em casos que sobem'],[num(ev)+' h','em pergunta que já tinha resposta']].map((k)=>'<div class="cd kpi"><div class="kn">'+k[0]+'</div><div class="mu" style="font-size:13px">'+k[1]+'</div></div>').join('');
 $('seml').textContent='São '+num(ev/8,1)+' dias por ano respondendo o que você já respondeu. Não é falha da equipe: a resposta só existe na sua cabeça. Guardada uma vez, ela passa a ser do escritório.';
 $('fim').textContent='Você marcou '+S.casos+' casos por semana subindo para você. Na onda 1, esse é o primeiro número que tem que cair. Se não cair, a onda 2 não começa.'}
 $('semp').addEventListener('click',(e)=>{const b=e.target.closest('[data-sem]');if(b){const k=b.dataset.sem;S[k]=Math.max(k==='casos'?1:5,Math.min(k==='pct'?100:200,S[k]+(+b.dataset.d)));rSem()}});
@@ -366,7 +496,7 @@ const d=DM[S.dm],pp=S.pp[S.dm];let h='<div class="lb">'+d.q+'</div><p style="fon
 if(!pp.length)h+='<div class="cd" style="background:var(--bg);border-color:var(--al)"><div class="lb" style="color:var(--al)">Nada parecido na base</div><p style="font-size:14px;margin-top:6px">Este pedido sobe para você. É o único dos três que precisa da sua cabeça hoje.</p></div><div><button class="btn" data-da="novo">Responder por áudio</button></div>';
 else{h+='<div class="lb" style="color:var(--mu)">O que já funcionou em caso parecido</div>';
 pp.forEach((c,i)=>{const txt=d.p[i]?d.p[i][0]:'[A sua resposta, com as suas palavras. O sistema transcreve, você confere e aprova.]';const ok=c[0]>=10&&c[1]/c[0]>=0.85;const us=S.us&&S.us[0]===S.dm&&S.us[1]===i;
-h+='<div class="cd'+(S.pulse===i?' okp':'')+'" style="background:var(--bg);display:flex;flex-direction:column;gap:8px;border-color:'+(ok?'var(--ok)':'var(--ln)')+'"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div class="lb" style="color:'+(ok?'var(--ok)':'var(--au)')+'">'+(ok?'Caminho confirmado':'Em teste')+'</div><div class="mu" style="font-size:13px">usado '+c[0]+(c[0]===1?' vez':' vezes')+' · funcionou em '+c[1]+'</div></div><p style="font-size:15px">'+txt+'</p>'+(us?'<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span style="font-size:14px">Funcionou?</span><button class="btn" data-da="sim" data-i="'+i+'">Sim</button><button class="gh" data-da="nao" data-i="'+i+'">Não</button></div>':'<div><button class="gh" data-da="usar" data-i="'+i+'">Usar este caminho</button></div>')+'</div>'});
+h+='<div class="cd'+(S.pulse===i?' okp':'')+'" style="background:var(--bg);display:flex;flex-direction:column;gap:8px;border-color:'+(ok?'var(--ok)':'var(--ln)')+'"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div class="lb" style="color:'+(ok?'var(--ok)':'var(--au)')+'">'+(ok?'Caminho confirmado':'Em teste')+'</div><div class="mu" style="font-size:13px">usado '+c[0]+(c[0]===1?' vez':' vezes')+' · funcionou em '+c[1]+'</div></div><p style="font-size:15px">'+txt+'</p><div class="prg"><div><div class="pt"><i style="width:'+Math.min(100,c[0]/10*100)+'%"></i></div><span>'+Math.min(c[0],10)+' de 10 usos para confirmar</span></div><div><div class="pt"><i class="'+(c[1]/c[0]>=0.85?'g':'')+'" style="width:'+(c[1]/c[0]*100)+'%"></i><u></u></div><span>funcionou em '+num(c[1]/c[0]*100)+'% · mínimo 85%</span></div></div>'+(us?'<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span style="font-size:14px">Funcionou?</span><button class="btn" data-da="sim" data-i="'+i+'">Sim</button><button class="gh" data-da="nao" data-i="'+i+'">Não</button></div>':'<div><button class="gh" data-da="usar" data-i="'+i+'">Usar este caminho</button></div>')+'</div>'});
 if(S.msg)h+='<p style="font-size:14px;color:var(--ok)">'+S.msg+'</p>'}
 $('dec').innerHTML=h;S.pulse=null}
 $('dms').addEventListener('click',(e)=>{const b=e.target.closest('[data-dm]');if(b){S.dm=+b.dataset.dm;S.us=null;S.msg='';rDec()}});
@@ -490,11 +620,12 @@ titulo: calc.nome, area: calc.area, leitura: leitura, acao: acao, fonte: fonte
 }
 });
 const CI=new Calc();let CV=null;
+function cbar(){const b=CV.kpis.map((k)=>{const m=/^R\$ ([\d.]+)$/.exec(k.n);return m?[+m[1].replace(/\./g,''),k]:null}).filter(Boolean);if(b.length<2)return'';const mx=Math.max.apply(null,b.map((x)=>x[0]))||1;return'<div class="cd"><div class="lb">Em proporção</div><div class="cmp">'+b.map((x)=>'<div class="cr1"><span>'+x[1].l+'</span><b>'+x[1].n+'</b></div><div class="ct"><i class="'+(x[0]===mx?'':'g')+'" style="width:'+Math.max(1.5,x[0]/mx*100)+'%"></i></div>').join('')+'</div></div>'}
 function rCalc(){CV=CI.renderVals();
 $('perfis').innerHTML=CV.perfis.map((p,i)=>'<button class="pill" style="'+p.st+'" data-cp="'+i+'">'+p.nome+'</button>').join('');
 $('calcs').innerHTML=CV.calcs.map((c,i)=>'<button class="cc" style="'+c.st+'" data-cc="'+i+'"><span class="lb">'+c.area+'</span><span style="font-size:15px;font-weight:600">'+c.nome+'</span></button>').join('');
 $('cparams').innerHTML='<div class="lb">Parâmetros · '+CV.perfil+'</div>'+CV.params.map((q,i)=>'<div class="prm"><div>'+q.label+'</div><div style="display:flex;align-items:center;gap:8px;flex:none"><button class="st" data-pm="'+i+'" aria-label="'+q.am+'">−</button><div class="pv">'+q.val+'</div><button class="st" data-pp="'+i+'" aria-label="'+q.ap+'">+</button></div></div>').join('')+'<p class="note" style="padding-top:8px">No uso real os parâmetros vêm do cadastro do cliente.</p>';
-$('cout').innerHTML='<div><div class="lb">'+CV.area+'</div><h3 style="font-size:24px;font-weight:600;font-style:italic">'+CV.titulo+'</h3></div><div class="row" style="gap:12px">'+CV.kpis.map((k)=>'<div class="cd kpi" style="flex-basis:170px"><div class="kn" style="font-size:26px">'+k.n+'</div><div class="mu" style="font-size:13px">'+k.l+'</div></div>').join('')+'</div><div class="cd" style="border-color:var(--au)"><div class="lb">Leitura</div><p style="font-size:15px;margin-top:6px">'+CV.leitura+'</p></div><div class="cd"><div class="lb">O que a plataforma faz com isso</div><p style="font-size:14px;margin-top:6px">'+CV.acao+'</p></div><p class="note">'+CV.fonte+'</p>'}
+$('cout').innerHTML='<div><div class="lb">'+CV.area+'</div><h3 style="font-size:24px;font-weight:600;font-style:italic">'+CV.titulo+'</h3></div><div class="row" style="gap:12px">'+CV.kpis.map((k)=>'<div class="cd kpi" style="flex-basis:170px"><div class="kn" style="font-size:26px">'+k.n+'</div><div class="mu" style="font-size:13px">'+k.l+'</div></div>').join('')+'</div>'+cbar()+'<div class="cd" style="border-color:var(--au)"><div class="lb">Leitura</div><p style="font-size:15px;margin-top:6px">'+CV.leitura+'</p></div><div class="cd"><div class="lb">O que a plataforma faz com isso</div><p style="font-size:14px;margin-top:6px">'+CV.acao+'</p></div><p class="note">'+CV.fonte+'</p>'}
 $('calculadoras').addEventListener('click',(e)=>{let b;if((b=e.target.closest('[data-cp]')))CV.perfis[+b.dataset.cp].pick();else if((b=e.target.closest('[data-cc]')))CV.calcs[+b.dataset.cc].pick();else if((b=e.target.closest('[data-pm]')))CV.params[+b.dataset.pm].menos();else if((b=e.target.closest('[data-pp]')))CV.params[+b.dataset.pp].mais()});
 
 /* 6 hoje e depois */
@@ -505,16 +636,22 @@ const CP=[['AdvBox','Processos, prazos e intimações. Tarefas com pontuação. 
 ['Agenda','Já está no celular de todos.','Separada do cliente, do processo e do contato.','Agenda conectada. Reunião, audiência e palestra na mesma linha, cada uma ligada ao seu registro.'],
 ['Canva e grupo da DPD','Rápido para lançar.','Sem área de membros, sem controle de renovação, material solto.','Membros, encontros e biblioteca. O método do escritório vira o conteúdo da comunidade.'],
 ['Planilhas e memória','Flexíveis.','Só valem quando alguém atualiza. Dependem de você lembrar.','Cada um trabalha na plataforma. O painel é consequência do trabalho, ao vivo.']];
-function rCp(){$('cps').innerHTML=CP.map((c,i)=>'<button class="tab'+(i===S.cp?' on':'')+'" data-cpi="'+i+'" aria-pressed="'+(i===S.cp)+'">'+c[0]+'</button>').join('');const c=CP[S.cp];$('cpout').innerHTML='<div class="cd" style="flex:1 1 260px"><div class="lb" style="color:var(--mu)">O que faz bem</div><p style="margin-top:6px">'+c[1]+'</p></div><div class="cd" style="flex:1 1 260px"><div class="lb" style="color:var(--al)">O que fica de fora</div><p style="margin-top:6px">'+c[2]+'</p></div><div class="cd" style="flex:1 1 260px;border-color:var(--au)"><div class="lb">Na plataforma única</div><p style="margin-top:6px">'+c[3]+'</p></div>'}
+function rHub(){const n=CP.length,L=['AdvBox','WhatsApp','Financeiro','Instagram','Agenda','Canva e DPD','Planilhas'];let a='',b='';
+for(let i=0;i<n;i++){const t=-Math.PI/2+i*2*Math.PI/n,x=170+Math.cos(t)*96,y=150+Math.sin(t)*96,lx=170+Math.cos(t)*118,ly=150+Math.sin(t)*118+4,on=i===S.cp,an=Math.abs(Math.cos(t))<0.25?'middle':Math.cos(t)>0?'start':'end';
+a+='<line class="hl'+(on?' on':'')+'" x1="170" y1="150" x2="'+x.toFixed(1)+'" y2="'+y.toFixed(1)+'"/><circle class="hn'+(on?' on':'')+'" cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="7"/><text class="ht'+(on?' on':'')+'" x="'+lx.toFixed(1)+'" y="'+ly.toFixed(1)+'" text-anchor="'+an+'">'+L[i]+'</text>';
+const yy=34+i*38;b+='<path class="hl'+(on?' on':'')+'" d="M96 '+yy+' C130 '+yy+',130 150,160 150" fill="none"/><circle class="hn'+(on?' on':'')+'" cx="96" cy="'+yy+'" r="6"/><text class="ht'+(on?' on':'')+'" x="84" y="'+(yy+4)+'" text-anchor="end">'+L[i]+'</text>'}
+$('hub').innerHTML='<figure><svg viewBox="0 0 340 300"><g>'+a+'</g><circle class="hc" cx="170" cy="150" r="30"/><text class="hx" x="170" y="155" text-anchor="middle">Você</text></svg><figcaption><b>Hoje</b> 7 ligações, todas passando por você</figcaption></figure><figure><svg viewBox="0 0 340 300"><g>'+b+'</g><rect class="hp" x="160" y="118" width="92" height="64" rx="10"/><text class="hx hy" x="206" y="147" text-anchor="middle">Plataforma</text><text class="hx hy" x="206" y="164" text-anchor="middle">MA</text><line class="hl on" x1="252" y1="150" x2="286" y2="150"/><circle class="hc" cx="308" cy="150" r="22"/><text class="hx" x="308" y="154" text-anchor="middle" style="font-size:11px">Você</text></svg><figcaption><b>Depois</b> uma tela, uma ligação</figcaption></figure>'}
+function rCp(){rHub();$('cps').innerHTML=CP.map((c,i)=>'<button class="tab'+(i===S.cp?' on':'')+'" data-cpi="'+i+'" aria-pressed="'+(i===S.cp)+'">'+c[0]+'</button>').join('');const c=CP[S.cp];$('cpout').innerHTML='<div class="cd" style="flex:1 1 260px"><div class="lb" style="color:var(--mu)">O que faz bem</div><p style="margin-top:6px">'+c[1]+'</p></div><div class="cd" style="flex:1 1 260px"><div class="lb" style="color:var(--al)">O que fica de fora</div><p style="margin-top:6px">'+c[2]+'</p></div><div class="cd" style="flex:1 1 260px;border-color:var(--au)"><div class="lb">Na plataforma única</div><p style="margin-top:6px">'+c[3]+'</p></div>'}
 $('cps').addEventListener('click',(e)=>{const b=e.target.closest('[data-cpi]');if(b){S.cp=+b.dataset.cpi;rCp()}});
 
 /* 7 ondas */
-const W=[['0','Imersão','3 semanas','Departamento por departamento: o que sobe para você, o que há no AdvBox, canais, financeiro. Você recebe o mapa, quem decide o quê e o plano fechado.','Você confere: o mapa bate com a realidade do escritório.'],
-['1','Comando e Comercial','8 semanas','Direção, Comercial, WhatsApp do escritório e agenda conectados. O AdvBox segue como está.','Você confere: casos que sobem por semana e tempo da primeira resposta comercial.'],
-['2','Assessoria, Financeiro e Marketing','8 semanas','Carteira, entregas, reformas, Raio-X, Pasta de Prova e calculadoras. Extrato lido sozinho e cobrança. Painel e radar dos perfis.','Você confere: clientes adequados em cada reforma e lançamentos conferidos sozinhos.'],
-['3','Contencioso','10 a 12 semanas','Processos e prazos na plataforma, em paralelo ao AdvBox por 60 dias. O AdvBox só sai com a sua aprovação por escrito.','Você confere: 60 dias de prazos idênticos nos dois sistemas.'],
-['4','Educação e aplicativos','8 semanas','Casa da DPD, Portal do Empresário na loja de aplicativos e Escritório-modelo.','Você confere: renovação da comunidade e uso do portal pelos clientes.']];
-function rWv(){$('wvs').innerHTML=W.map((w,i)=>'<button class="wv'+(i===S.wv?' on':'')+'" data-wv="'+i+'" aria-pressed="'+(i===S.wv)+'"><span>'+w[0]+'</span><b style="font-size:15px">'+w[1]+'</b><small class="mu">'+w[2]+'</small></button>').join('');const w=W[S.wv];$('wvout').innerHTML='<div class="lb">Onda '+w[0]+' · '+w[1]+' · '+w[2]+'</div><p style="font-size:16px;margin-top:6px">'+w[3]+'</p><p class="mu" style="font-size:14px;margin-top:8px">'+w[4]+'</p>'}
+const W=[['0','Imersão','3 semanas','Departamento por departamento: o que sobe para você, o que há no AdvBox, canais, financeiro. Você recebe o mapa, quem decide o quê e o plano fechado.','Você confere: o mapa bate com a realidade do escritório.','Você vê, em uma folha, para onde vai o seu tempo e o da equipe.'],
+['1','Comando e Comercial','8 semanas','Direção, Comercial, WhatsApp do escritório e agenda conectados. O AdvBox segue como está.','Você confere: casos que sobem por semana e tempo da primeira resposta comercial.','Menos interrupção para você. Cada contato de palestra com dono e prazo de resposta.'],
+['2','Assessoria, Financeiro e Marketing','8 semanas','Carteira, entregas, reformas, Raio-X, Pasta de Prova e calculadoras. Extrato lido sozinho e cobrança. Painel e radar dos perfis.','Você confere: clientes adequados em cada reforma e lançamentos conferidos sozinhos.','Carteira pronta para 2027 cliente por cliente. Financeiro com menos conferência manual.'],
+['3','Contencioso','10 a 12 semanas','Processos e prazos na plataforma, em paralelo ao AdvBox por 60 dias. O AdvBox só sai com a sua aprovação por escrito.','Você confere: 60 dias de prazos idênticos nos dois sistemas.','Uma ferramenta a menos. O processo passa a enxergar o cliente e o financeiro.'],
+['4','Educação e aplicativos','8 semanas','Casa da DPD, Portal do Empresário na loja de aplicativos e Escritório-modelo.','Você confere: renovação da comunidade e uso do portal pelos clientes.','Comunidade e cliente com casa própria, com a sua marca.']];
+const WK=[[0,3],[3,8],[11,8],[19,12],[31,8]];
+function rWv(){$('wvs').innerHTML='<div class="gax"><span></span><div><span>início</span><span>3 meses</span><span>6 meses</span><span>9 meses</span></div></div>'+W.map((w,i)=>'<button class="gt'+(i===S.wv?' on':'')+'" data-wv="'+i+'" aria-pressed="'+(i===S.wv)+'"><span class="gl2"><em>'+w[0]+'</em><b>'+w[1]+'</b><small>'+w[2]+'</small></span><span class="gtr"><i style="left:'+(WK[i][0]/39*100)+'%;width:'+(WK[i][1]/39*100)+'%"></i></span></button>').join('');const w=W[S.wv];$('wvout').innerHTML='<div class="lb">Onda '+w[0]+' · '+w[1]+' · '+w[2]+'</div><div class="w3"><div><div class="lb" style="color:var(--mu)">A entrega</div><p>'+w[3]+'</p></div><div class="wg"><div class="lb">O ganho</div><p>'+w[5]+'</p></div><div><div class="lb" style="color:var(--ok)">Como você confere</div><p>'+w[4].replace('Você confere: ','').replace(/^./,(c)=>c.toUpperCase())+'</p></div></div>'}
 $('wvs').addEventListener('click',(e)=>{const b=e.target.closest('[data-wv]');if(b){S.wv=+b.dataset.wv;rWv()}});
 
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('abertura').addEventListener('pointermove',(e)=>{const r=e.currentTarget.getBoundingClientRect();e.currentTarget.style.setProperty('--mx',(e.clientX-r.left)+'px');e.currentTarget.style.setProperty('--my',(e.clientY-r.top)+'px')});
