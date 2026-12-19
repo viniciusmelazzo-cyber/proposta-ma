@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MA Advocacia · proposta Melazzo</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Proposta da Melazzo Consultoria para a MA Advocacia. Demonstração interativa.">
+<meta name="theme-color" content="#121110">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:title" content="MA Advocacia · proposta Melazzo">
+<meta property="og:description" content="Uma plataforma só, com a sua marca. Demonstração interativa.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23121110'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='28' text-anchor='middle' fill='%23c9a96a'%3EMA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Poppins:ital,wght@0,400;0,500;0,600;1,600&display=swap">
+<style>
+:root{--bg:#121110;--pn:#1b1917;--ln:#2e2a26;--tx:#f3ece0;--mu:#b5aa9a;--au:#c9a96a;--au2:#e3c88f;--ok:#7fc3a4;--al:#e08a66}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+section{scroll-margin-top:64px}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Poppins,system-ui,sans-serif;line-height:1.55;font-size:16px}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--au2);outline-offset:2px}
+h1,h2,h3{margin:0;text-wrap:balance}
+p{margin:0}
+.top{position:sticky;top:0;z-index:5;background:rgba(18,17,16,.94);border-bottom:1px solid var(--ln);backdrop-filter:blur(6px)}
+.topin{max-width:1180px;margin:0 auto;padding:10px 20px;display:flex;gap:14px;align-items:center}
+.wm{font-family:'Cormorant Garamond',serif;font-size:28px;line-height:1;letter-spacing:.04em;flex:none}
+.chs{display:flex;gap:4px;overflow-x:auto;min-width:0;flex:1;scrollbar-width:none}
+.chs::-webkit-scrollbar{display:none}
+.ch{flex:none;background:none;border:0;color:var(--mu);font-size:13px;padding:10px 12px;border-radius:8px;min-height:44px;white-space:nowrap}
+.ch:hover{color:var(--tx)}
+.ch.on{color:#121110;background:var(--au);font-weight:600}
+.bar{height:2px;background:var(--ln)}.bar i{display:block;height:2px;width:0;background:var(--au);transition:width .2s}
+section{max-width:1180px;margin:0 auto;padding:72px 20px 56px;display:flex;flex-direction:column;gap:24px;min-height:92vh;justify-content:center}
+.lb{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--au);font-weight:600}
+.mu{color:var(--mu)}
+.h1{font-size:clamp(30px,5vw,54px);font-weight:600;font-style:italic;line-height:1.12}
+.h2{font-size:clamp(24px,3.4vw,36px);font-weight:600;font-style:italic;line-height:1.18}
+.lead{font-size:17px;color:var(--mu);max-width:720px}
+.cd{background:var(--pn);border:1px solid var(--ln);border-radius:14px;padding:20px}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+.row>*{min-width:0}
+.btn{background:var(--au);color:#121110;border:0;border-radius:10px;padding:13px 22px;font-weight:600;min-height:44px}
+.btn:hover{background:var(--au2)}
+.gh{background:transparent;color:var(--tx);border:1px solid var(--ln);border-radius:10px;padding:12px 18px;min-height:44px}
+.gh:hover{border-color:var(--au)}
+.pill{padding:10px 14px;min-height:44px;border-radius:99px;border:1px solid var(--ln);background:var(--pn);color:var(--tx);font-size:14px}
+.pill.on,.tab.on{background:var(--au);color:#121110;font-weight:600;border-color:var(--au)}
+.tab{padding:10px 14px;min-height:44px;border-radius:8px;border:1px solid var(--ln);background:var(--pn);color:var(--tx);font-size:14px}
+.sub{border-color:var(--au);background:transparent;border-radius:99px;font-size:13px}
+.kn{font-size:30px;font-weight:600;line-height:1.15;font-variant-numeric:tabular-nums}
+.kpi{flex:1 1 190px;display:flex;flex-direction:column;gap:4px}
+table{border-collapse:collapse;width:100%;min-width:680px}
+th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);text-align:left;padding:12px 14px;border-bottom:1px solid var(--ln);font-weight:600}
+td{padding:12px 14px;border-bottom:1px solid var(--ln);font-size:14px;vertical-align:top}
+tr:last-child td{border-bottom:0}
+.tw{padding:0;overflow-x:auto}
+.st{width:44px;height:44px;border-radius:8px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font-size:20px}
+.st:hover{border-color:var(--au)}
+.prm{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--ln);font-size:14px}
+.pv{min-width:110px;text-align:center;font-size:16px;font-weight:600;font-variant-numeric:tabular-nums}
+.bars{display:flex;flex-direction:column;gap:6px}
+.br{display:grid;grid-template-columns:minmax(120px,220px) minmax(0,1fr) 36px;gap:12px;align-items:center;background:none;border:1px solid transparent;border-radius:10px;padding:8px 10px;color:var(--tx);text-align:left;min-height:44px;font-size:14px}
+.br:hover{border-color:var(--ln)}.br.on{border-color:var(--au);background:var(--pn)}
+.br i{display:block;height:10px;border-radius:5px;background:var(--au)}
+.br b{text-align:right;font-variant-numeric:tabular-nums}
+.next{align-self:flex-start;margin-top:8px}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.fade.in{opacity:1;transform:none}
+.cc{flex:1 1 150px;text-align:left;padding:14px;border-radius:12px;border:1px solid var(--ln);background:var(--pn);color:var(--tx);display:flex;flex-direction:column;gap:4px;min-height:44px}
+.cc.on{border-color:var(--au);background:#221f1c}
+.wv{flex:1 1 150px;text-align:left;padding:16px;border-radius:12px;border:1px solid var(--ln);background:var(--pn);color:var(--tx);display:flex;flex-direction:column;gap:4px}
+.wv.on{border-color:var(--au);background:#221f1c}
+.wv span{font-family:'Cormorant Garamond',serif;font-size:36px;line-height:1;color:var(--au)}
+.note{font-size:12px;color:var(--mu)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fade{opacity:1;transform:none;transition:none}.bar i{transition:none}}
+@media (max-width:640px){section{padding:56px 16px 40px}.br{grid-template-columns:minmax(0,1fr) 36px}.br i{display:none}}
+
+/* ---- textura, luz e contraste ---- */
+:root{--hv:#221f1c}
+body::before{content:'';position:fixed;inset:0;z-index:4;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
+section{max-width:none;position:relative;overflow:hidden;padding-inline:max(20px,calc((100vw - 1180px)/2 + 20px))}
+section>*{position:relative;z-index:1}
+section[data-n]::before{content:attr(data-n);position:absolute;z-index:0;right:max(8px,calc((100vw - 1180px)/2 - 30px));top:44px;font-family:'Cormorant Garamond',serif;font-size:clamp(120px,16vw,230px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(201,169,106,.2);pointer-events:none;user-select:none}
+section+section::after{content:'';position:absolute;z-index:0;top:0;left:12%;right:12%;height:1px;background:linear-gradient(90deg,transparent,var(--au),transparent);opacity:.55}
+#abertura{background:radial-gradient(640px circle at var(--mx,72%) var(--my,34%),rgba(201,169,106,.2),transparent 62%),radial-gradient(900px circle at 0% 100%,rgba(201,169,106,.07),transparent 60%)}
+.mono{position:absolute!important;z-index:0!important;right:max(0px,calc((100vw - 1180px)/2 - 40px));top:50%;transform:translateY(-52%);font-family:'Cormorant Garamond',serif;font-size:clamp(200px,32vw,460px);line-height:.8;letter-spacing:.02em;color:transparent;-webkit-text-stroke:1px rgba(227,200,143,.26);pointer-events:none;user-select:none}
+.h1{font-size:clamp(34px,6.2vw,76px)}
+.gold{background:linear-gradient(100deg,#f7e9c6 0%,#c9a96a 45%,#8f6f35 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cd{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,0) 42%),var(--pn);box-shadow:inset 0 1px 0 rgba(255,255,255,.05),0 24px 44px -28px rgba(0,0,0,.75)}
+.kn{background:linear-gradient(180deg,#f8ecd0,#c9a96a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{box-shadow:0 10px 30px -10px rgba(201,169,106,.55);transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 14px 34px -10px rgba(201,169,106,.7)}
+.tab,.pill,.cc,.wv,.br,.gh,.st{transition:transform .15s,border-color .15s,background .15s}
+.tab:hover,.pill:hover,.cc:hover,.wv:hover{transform:translateY(-1px);border-color:var(--au)}
+.cc.on,.wv.on{background:var(--hv);box-shadow:0 0 0 1px var(--au),0 18px 40px -22px rgba(201,169,106,.6)}
+.bar i{box-shadow:0 0 12px rgba(201,169,106,.9)}
+.br i{background:linear-gradient(90deg,#8f6f35,#e3c88f)}
+#abertura>*{animation:rise .8s both}
+#abertura>*:nth-child(2){animation-delay:.05s}#abertura>*:nth-child(3){animation-delay:.18s}#abertura>*:nth-child(4){animation-delay:.3s}#abertura>*:nth-child(5){animation-delay:.4s}#abertura>*:nth-child(6){animation-delay:.5s}#abertura>*:nth-child(7){animation-delay:.6s}
+#abertura>.mono{animation:none}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes glow{0%{box-shadow:0 0 0 0 rgba(127,195,164,.6)}100%{box-shadow:0 0 0 18px rgba(127,195,164,0)}}
+.okp{animation:glow .9s 1}
+/* seção clara: creme e bronze */
+.cream{--bg:#f1e9da;--pn:#fbf6ec;--ln:#d9ccb4;--tx:#1a1714;--mu:#5c5347;--au:#7d5b1f;--au2:#5f4414;--ok:#2c7355;--al:#a04a27;--hv:#efe2c8;background:linear-gradient(180deg,#f4ecde,#ece2cf);color:var(--tx)}
+.cream .cd{background:var(--pn);box-shadow:0 22px 40px -28px rgba(70,50,20,.45)}
+.cream .kn{background:none;color:var(--tx)}
+.cream .btn{background:#1a1714;color:#f4ecde;box-shadow:0 10px 26px -12px rgba(26,23,20,.7)}
+.cream .btn:hover{background:#2b2622}
+.cream .st{background:var(--pn);color:var(--tx)}
+.cream .tab,.cream .pill{background:var(--pn);color:var(--tx)}
+.cream .tab.on,.cream .pill.on{background:#1a1714;border-color:#1a1714;color:#f4ecde}
+.cream[data-n]::before{-webkit-text-stroke:1px rgba(125,91,31,.28)}
+@media (prefers-reduced-motion:reduce){#abertura>*{animation:none}.okp{animation:none}.btn,.tab,.pill,.cc,.wv{transition:none}}
+@media (max-width:640px){section{padding-inline:16px}.mono{opacity:.5}}
+@media (max-width:640px){
+.br{grid-template-columns:minmax(0,1fr) 36px;row-gap:6px}
+.br>span:nth-child(2){grid-column:1/-1;grid-row:2}
+.br i{display:block;height:6px}
+section[data-n]::before{font-size:84px;top:14px;right:10px}
+table{min-width:0}thead{display:none}
+tbody tr{display:block;padding:12px 16px;border-bottom:1px solid var(--ln)}
+tbody tr:last-child{border-bottom:0}
+tbody td{display:block;padding:1px 0;border:0}
+tbody td:first-child{font-weight:600;padding-bottom:3px}
+tbody td+td{color:var(--mu);font-size:13px}
+tbody td:last-child{color:var(--au);font-weight:600}
+}
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:break-word}
+.prm{flex-wrap:wrap}.prm>div:first-child{flex:1 1 120px;min-width:0}
+@media (max-width:380px){.cd{padding:16px}}
+@supports(padding:max(0px)){section{padding-left:max(var(--px,20px),env(safe-area-inset-left));padding-right:max(var(--px,20px),env(safe-area-inset-right))}}
+@media (min-width:641px){section{--px:max(20px,calc((100vw - 1180px)/2 + 20px))}}
+@media (max-width:640px){section{--px:16px}}
+@media (max-width:360px){.h1{font-size:30px}.btn{width:100%}}
+@media (min-width:1800px){html{font-size:112%}}
+</style>
+</head>
+<body>
+<div class="top"><div class="topin"><div class="wm">MA</div><nav class="chs" id="chs" aria-label="Capítulos"></nav></div><div class="bar"><i id="prog"></i></div></div>
+
+<section id="abertura">
+<div class="mono" aria-hidden="true">MA</div>
+<div class="lb">Proposta da Melazzo Consultoria para a MA Advocacia · <span id="hoje"></span></div>
+<h1 class="h1">O advogado não é bombeiro.<br><span class="gold">A sócia também não.</span></h1>
+<p class="lead">Dra. Mariana, você ensina o empresário a parar de apagar incêndio e a documentar. Viemos propor a mesma estrutura para o seu escritório: uma plataforma só, com a sua marca, onde cada departamento trabalha e o comando fica ao vivo na sua mão.</p>
+<p class="lead">Isto não é um PDF. É para clicar. Leva uns dez minutos.</p>
+<div class="row"><button class="btn" data-go="pesquisa">Começar</button><button class="gh" data-go="plataforma">Ir direto para a plataforma</button></div>
+<p class="note">Demonstração preparada pela Melazzo Consultoria. Clientes, pessoas e números das telas são exemplo.</p>
+</section>
+
+<section id="pesquisa" data-n="1">
+<div class="lb">1 · O que lemos antes de vir</div>
+<h2 class="h2">186 legendas suas, uma por uma.</h2>
+<p class="lead">Separamos o seu conteúdo público por assunto. Clique em um assunto para ver o que ele virou dentro da plataforma.</p>
+<div class="row" style="align-items:flex-start">
+<div class="cd bars" style="flex:3 1 420px" id="temas"></div>
+<div class="cd" style="flex:2 1 320px;display:flex;flex-direction:column;gap:10px;border-color:var(--au)" id="temaout" aria-live="polite"></div>
+</div>
+<div class="row">
+<div class="cd kpi"><div class="kn">30,3 mil × 703</div><div class="mu" style="font-size:13px">seguidores no seu perfil e no perfil do escritório. A autoridade está em você. A plataforma existe para ela virar método do escritório.</div></div>
+<div class="cd kpi"><div class="kn">3 comunidades</div><div class="mu" style="font-size:13px">de donos de alimentação aparecem nas suas palestras. O contato nasce no evento, e hoje ninguém mede qual evento fechou contrato.</div></div>
+<div class="cd kpi"><div class="kn">R$ 375 mil</div><div class="mu" style="font-size:13px">por mês é o que R$ 4,5 milhões em 2027 exigem. Com você decidindo tudo, a conta não fecha em horas.</div></div>
+</div>
+<button class="btn next" data-go="semana">Seguir: a sua semana</button>
+</section>
+
+<section id="semana" data-n="2" class="cream">
+<div class="lb">2 · A sua semana, em número</div>
+<h2 class="h2">Quanto do seu ano vai em pergunta que já tinha resposta?</h2>
+<p class="lead">Os três números abaixo são chute nosso. Ajuste para os seus. O resultado acompanha você até a última tela.</p>
+<div class="row" style="align-items:flex-start">
+<div class="cd" style="flex:2 1 340px" id="semp"></div>
+<div style="flex:3 1 420px;display:flex;flex-direction:column;gap:14px">
+<div class="row" id="semk"></div>
+<div class="cd" style="border-color:var(--au)"><div class="lb">Leitura</div><p id="seml" style="margin-top:6px"></p></div>
+</div>
+</div>
+<button class="btn next" data-go="decisao">Seguir: o problema que se repete</button>
+</section>
+
+<section id="decisao" data-n="3">
+<div class="lb">3 · O problema que se repete</div>
+<h2 class="h2">Problema repetido não precisa de você de novo.</h2>
+<p class="lead">Escritório vive de problema parecido. Cada resposta dada fica guardada junto com o resultado que teve. Quando chega um pedido novo, o sistema mostra o que já funcionou em caso parecido. Não é solução pronta: é a memória do escritório, que melhora a cada uso.</p>
+<div class="row" style="gap:10px">
+<div class="cd" style="flex:1 1 200px"><div class="lb">1 · Chegou o pedido</div><p style="font-size:14px;margin-top:6px">Quem atende escreve ou fala o problema, do jeito que o cliente contou.</p></div>
+<div class="cd" style="flex:1 1 200px"><div class="lb">2 · O sistema aponta</div><p style="font-size:14px;margin-top:6px">Mostra o que já foi feito em caso parecido e como terminou.</p></div>
+<div class="cd" style="flex:1 1 200px"><div class="lb">3 · A equipe testa</div><p style="font-size:14px;margin-top:6px">Usa o caminho e marca se funcionou. Cada uso conta.</p></div>
+<div class="cd" style="flex:1 1 200px"><div class="lb">4 · Vira o jeito do escritório</div><p style="font-size:14px;margin-top:6px">Depois de testado várias vezes, o caminho fica confirmado e entra no treinamento.</p></div>
+</div>
+<p class="lead">Experimente. Escolha um pedido que chegou hoje.</p>
+<div class="row" style="gap:6px" id="dms"></div>
+<div class="cd" style="max-width:820px;display:flex;flex-direction:column;gap:14px" id="dec" aria-live="polite"></div>
+<p class="note">Sem caso parecido, o pedido sobe para você. A sua resposta entra na base como primeiro teste. Caminho que para de funcionar volta para a sua revisão.</p>
+<button class="btn next" data-go="plataforma">Seguir: a plataforma inteira</button>
+</section>
+
+<section id="plataforma" data-n="4">
+<div class="lb">4 · A plataforma</div>
+<h2 class="h2">Cada aba é um departamento. Todo mundo trabalha aqui.</h2>
+<p class="lead">O que um registra alimenta o outro. Navegue pelas abas e veja, em cada tela, o que ela alimenta e onde isso está hoje.</p>
+<div class="row" style="gap:6px" id="deps" role="tablist" aria-label="Departamentos"></div>
+<div class="row" style="gap:6px;border-bottom:1px solid var(--ln);padding-bottom:12px" id="subs"></div>
+<div id="tela" style="display:flex;flex-direction:column;gap:16px" aria-live="polite"></div>
+<button class="btn next" data-go="calculadoras">Seguir: calculadoras de 2027</button>
+</section>
+
+<section id="calculadoras" data-n="5">
+<div class="lb">5 · Calculadoras 2027</div>
+<h2 class="h2">O número do cliente, na reunião, em um minuto.</h2>
+<p class="lead">Escolha o perfil, ajuste os parâmetros e a conta sai com a regra de 2027. Quando a regra muda, nós atualizamos a calculadora e a carteira inteira é recalculada.</p>
+<div class="row" style="gap:6px" id="perfis"></div>
+<div class="row" style="gap:10px" id="calcs"></div>
+<div class="row" style="gap:20px;align-items:flex-start">
+<div class="cd" style="flex:2 1 340px" id="cparams"></div>
+<div style="flex:3 1 440px;display:flex;flex-direction:column;gap:14px" id="cout" aria-live="polite"></div>
+</div>
+<p class="note">A calculadora estima. A orientação ao cliente é do advogado do escritório, com o contador quando o tema é tributário. Parâmetros legais a validar pelo seu time.</p>
+<button class="btn next" data-go="hoje-e-depois">Seguir: hoje e depois</button>
+</section>
+
+<section id="hoje-e-depois" data-n="6" class="cream">
+<div class="lb">6 · Hoje e depois</div>
+<h2 class="h2">Sete ferramentas e a sua memória. Ou uma tela.</h2>
+<p class="lead">Nenhuma ferramenta de hoje é ruim. O problema é que nenhuma conversa com a outra, e quem faz a ligação é você. Clique em cada uma.</p>
+<div class="row" style="gap:10px" id="cps"></div>
+<div class="row" id="cpout" aria-live="polite"></div>
+<button class="btn next" data-go="proposta">Seguir: como entra</button>
+</section>
+
+<section id="proposta" data-n="7">
+<div class="lb">7 · Como entra</div>
+<h2 class="h2">Compramos o seu desafio, não vendemos um sistema.</h2>
+<p class="lead">O compromisso é resolver o que trava hoje e o que aparecer no caminho, a cada mudança de lei ou de tamanho. Entra em ondas. Cada onda funciona sozinha, e a seguinte só começa se a anterior entregou o número combinado.</p>
+<div class="row" style="gap:10px" id="wvs"></div>
+<div class="cd" id="wvout" style="border-color:var(--au)" aria-live="polite"></div>
+<div class="row">
+<div class="cd" style="flex:1 1 300px;border-color:var(--al)"><div class="lb" style="color:var(--al)">O que é novo para nós</div><p style="font-size:14px;margin-top:6px">É o nosso primeiro escritório de advocacia. A ligação com os tribunais será contratada de um provedor especializado. Por isso o contencioso entra por último e roda em dobro com o AdvBox por 60 dias.</p></div>
+<div class="cd" style="flex:1 1 300px"><div class="lb">Dados e sigilo</div><p style="font-size:14px;margin-top:6px">Os dados são do escritório e saem quando você quiser, em formato aberto. Acesso por nível. IA como apoio, com advogado responsável, dentro da recomendação da OAB.</p></div>
+<div class="cd" style="flex:1 1 300px"><div class="lb">O que precisamos de você</div><p style="font-size:14px;margin-top:6px">Uma hora por semana na imersão. Acesso de leitura ao AdvBox e ao financeiro. Quem cuida das finanças na mesa desde o início. Um responsável interno pelo projeto.</p></div>
+</div>
+<div class="cd" style="border-color:var(--au);display:flex;flex-direction:column;gap:8px"><div class="lb">O primeiro número</div><p id="fim" style="font-size:17px"></p></div>
+<h3 class="h2" style="margin-top:12px">Faz sentido para você?</h3>
+<p class="lead">Se fizer, o próximo passo é a imersão de três semanas. Valores entram depois dela, com o escopo que você aprovar.</p>
+<p>Vinícius Melazzo · Melazzo Consultoria · contato@melazzo.co · (34) 9 9727-9229</p>
+<p class="note">Demonstração preparada pela Melazzo Consultoria para a MA Advocacia. Clientes, pessoas e números das telas são exemplo. Regras de 2027 conferidas em dezembro de 2026, a validar no texto oficial.</p>
+</section>
+
+<script>
+const $=(i)=>document.getElementById(i);
+const CH=[['abertura','Início'],['pesquisa','O que lemos'],['semana','Sua semana'],['decisao','Problema repetido'],['plataforma','Plataforma'],['calculadoras','Calculadoras'],['hoje-e-depois','Hoje e depois'],['proposta','Como entra']];
+const S=Object.assign({tema:0,casos:9,min:15,pct:70,dec:0,d:0,s:0,cp:0,wv:0,calc:{}},(function(){try{return JSON.parse(sessionStorage.getItem('ma')||'{}')}catch(e){return {}}})());
+addEventListener('pagehide',()=>{try{sessionStorage.setItem('ma',JSON.stringify(S))}catch(e){}});
+const num=(x,d)=>x.toLocaleString('pt-BR',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
+
+/* capítulos */
+$('chs').innerHTML=CH.map((c)=>'<button class="ch" data-go="'+c[0]+'">'+c[1]+'</button>').join('');
+function go(id){const el=$(id);if(el){el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});try{history.replaceState(null,'','#'+id)}catch(e){}}}
+document.addEventListener('click',(e)=>{const b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
+function spy(){const y=scrollY+innerHeight*0.35;let cur=CH[0][0];CH.forEach((c)=>{const el=$(c[0]);if(el&&el.offsetTop<=y)cur=c[0]});document.querySelectorAll('.ch').forEach((b)=>{const on=b.dataset.go===cur;b.classList.toggle('on',on);if(on&&b.scrollIntoView&&!b._s){}});const h=document.documentElement.scrollHeight-innerHeight;$('prog').style.width=(h>0?Math.min(100,scrollY/h*100):0)+'%'}
+addEventListener('scroll',spy,{passive:true});
+addEventListener('keydown',(e)=>{if(e.target.closest('button,a'))return;const y=scrollY+innerHeight*0.35;let i=0;CH.forEach((c,k)=>{if($(c[0]).offsetTop<=y)i=k});if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(CH[Math.min(CH.length-1,i+1)][0])}if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(CH[Math.max(0,i-1)][0])}});
+$('hoje').textContent=new Date().toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric'});
+
+/* 1 pesquisa */
+const T=[['Trabalhista preventivo',78,'É o centro do seu conteúdo e da sua carteira.','Assessoria: carteira nas reformas, Pasta de Prova por colaborador, Montador de Escala 5x2 e a calculadora de jornada.'],
+['PJ, contratos e documentos',56,'"Na Justiça o que vale é o documento."','Padrão de qualidade por tipo de documento, cadastro de Prestadores com alerta de vínculo e revisão de uma parte por sorteio.'],
+['Advogados e DPD',26,'Você já ensina outros advogados a construir escritório.','Educação: casa própria para a comunidade e o Escritório-modelo, a plataforma sem dado de cliente como material de aula.'],
+['Postura e carreira',24,'Mostra o tom: direto, sem rodeio.','Não virou ferramenta. Virou o tom desta proposta e das telas.'],
+['Tributário',16,'Frente nova, com 2027 batendo na porta.','Tributário e Marcas: Regime 2027 cliente por cliente, Cardápio 2027 e a calculadora de CBS.'],
+['Eventos e palestras',11,'É de onde vêm os seus clientes.','Comercial: QR próprio de cada palestra e o canal de chegada acompanhando o contato até o contrato.'],
+['Marca e societário',9,'"CNPJ e CPF andam juntos."','Vigia de Marca para a carteira e a calculadora de retirada dos sócios.']];
+function rTema(){$('temas').innerHTML=T.map((t,i)=>'<button class="br'+(i===S.tema?' on':'')+'" data-tema="'+i+'" aria-pressed="'+(i===S.tema)+'"><span>'+t[0]+'</span><span><i style="width:'+(t[1]/78*100)+'%"></i></span><b>'+t[1]+'</b></button>').join('');const t=T[S.tema];$('temaout').innerHTML='<div class="lb">'+t[0]+' · '+t[1]+' legendas</div><p style="font-size:17px;font-style:italic">'+t[2]+'</p><div class="lb" style="color:var(--mu);margin-top:6px">Virou</div><p style="font-size:15px">'+t[3]+'</p>'}
+$('temas').addEventListener('click',(e)=>{const b=e.target.closest('[data-tema]');if(b){S.tema=+b.dataset.tema;rTema()}});
+
+/* 2 semana */
+const SP=[['casos','Casos que sobem para você por semana',1,''],['min','Minutos por caso, com a interrupção',5,' min'],['pct','Quantos já tinham resposta sua',5,'%']];
+function rSem(){$('semp').innerHTML='<div class="lb">Ajuste para os seus números</div>'+SP.map((p)=>'<div class="prm"><div>'+p[1]+'</div><div style="display:flex;align-items:center;gap:8px;flex:none"><button class="st" data-sem="'+p[0]+'" data-d="-'+p[2]+'" aria-label="Diminuir '+p[1]+'">−</button><div class="pv">'+S[p[0]]+p[3]+'</div><button class="st" data-sem="'+p[0]+'" data-d="'+p[2]+'" aria-label="Aumentar '+p[1]+'">+</button></div></div>').join('');
+const ano=S.casos*48,h=ano*S.min/60,ev=h*S.pct/100;
+$('semk').innerHTML=[[num(ano),'interrupções por ano'],[num(h)+' h','do seu ano em casos que sobem'],[num(ev)+' h','em pergunta que já tinha resposta'],[num(ev/8,1),'dias inteiros de trabalho']].map((k)=>'<div class="cd kpi"><div class="kn">'+k[0]+'</div><div class="mu" style="font-size:13px">'+k[1]+'</div></div>').join('');
+$('seml').textContent='São '+num(ev/8,1)+' dias por ano respondendo o que você já respondeu. Não é falha da equipe: a resposta só existe na sua cabeça. Guardada uma vez, ela passa a ser do escritório.';
+$('fim').textContent='Você marcou '+S.casos+' casos por semana subindo para você. Na onda 1, esse é o primeiro número que tem que cair. Se não cair, a onda 2 não começa.'}
+$('semp').addEventListener('click',(e)=>{const b=e.target.closest('[data-sem]');if(b){const k=b.dataset.sem;S[k]=Math.max(k==='casos'?1:5,Math.min(k==='pct'?100:200,S[k]+(+b.dataset.d)));rSem()}});
+
+/* 3 problema que se repete */
+const DM=[{t:'Cliente quer manter parte da equipe na escala antiga',q:'Líder Trabalhista · Rede Sabor da Orla, 4 unidades',p:[['Reunião de alinhamento com o dono e aditivo assinado antes de mexer na escala.',14,13],['Mudança em duas etapas, com data final por escrito.',3,2]]},
+{t:'Colaborador parou de aparecer no trabalho',q:'Analista 2 · Marmitaria Sol Nascente',p:[['Convocação por escrito com prazo, registro das tentativas e só depois a rescisão.',22,21]]},
+{t:'Cliente pede parecer fora do contrato',q:'Líder Contratos · Brasa Burger',p:[]}];
+if(!S.pp)S.pp=DM.map((d)=>d.p.map((x)=>[x[1],x[2]]));
+if(S.dm==null)S.dm=0;
+function rDec(){$('dms').innerHTML=DM.map((d,i)=>'<button class="pill'+(i===S.dm?' on':'')+'" data-dm="'+i+'" aria-pressed="'+(i===S.dm)+'">'+d.t+'</button>').join('');
+const d=DM[S.dm],pp=S.pp[S.dm];let h='<div class="lb">'+d.q+'</div><p style="font-size:17px">'+d.t+'.</p>';
+if(!pp.length)h+='<div class="cd" style="background:var(--bg);border-color:var(--al)"><div class="lb" style="color:var(--al)">Nada parecido na base</div><p style="font-size:14px;margin-top:6px">Este pedido sobe para você. É o único dos três que precisa da sua cabeça hoje.</p></div><div><button class="btn" data-da="novo">Responder por áudio</button></div>';
+else{h+='<div class="lb" style="color:var(--mu)">O que já funcionou em caso parecido</div>';
+pp.forEach((c,i)=>{const txt=d.p[i]?d.p[i][0]:'[A sua resposta, com as suas palavras. O sistema transcreve, você confere e aprova.]';const ok=c[0]>=10&&c[1]/c[0]>=0.85;const us=S.us&&S.us[0]===S.dm&&S.us[1]===i;
+h+='<div class="cd'+(S.pulse===i?' okp':'')+'" style="background:var(--bg);display:flex;flex-direction:column;gap:8px;border-color:'+(ok?'var(--ok)':'var(--ln)')+'"><div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><div class="lb" style="color:'+(ok?'var(--ok)':'var(--au)')+'">'+(ok?'Caminho confirmado':'Em teste')+'</div><div class="mu" style="font-size:13px">usado '+c[0]+(c[0]===1?' vez':' vezes')+' · funcionou em '+c[1]+'</div></div><p style="font-size:15px">'+txt+'</p>'+(us?'<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span style="font-size:14px">Funcionou?</span><button class="btn" data-da="sim" data-i="'+i+'">Sim</button><button class="gh" data-da="nao" data-i="'+i+'">Não</button></div>':'<div><button class="gh" data-da="usar" data-i="'+i+'">Usar este caminho</button></div>')+'</div>'});
+if(S.msg)h+='<p style="font-size:14px;color:var(--ok)">'+S.msg+'</p>'}
+$('dec').innerHTML=h;S.pulse=null}
+$('dms').addEventListener('click',(e)=>{const b=e.target.closest('[data-dm]');if(b){S.dm=+b.dataset.dm;S.us=null;S.msg='';rDec()}});
+$('dec').addEventListener('click',(e)=>{const b=e.target.closest('[data-da]');if(!b)return;const a=b.dataset.da,i=+b.dataset.i,pp=S.pp[S.dm];
+if(a==='novo'){pp.push([1,1]);S.msg='Resposta guardada como primeiro teste. Na próxima vez que chegar pedido parecido, ela aparece aqui para quem estiver atendendo.'}
+if(a==='usar'){S.us=[S.dm,i];S.msg=''}
+if(a==='sim'){pp[i][0]++;pp[i][1]++;S.us=null;S.pulse=i;S.msg=(pp[i][0]>=10&&pp[i][1]/pp[i][0]>=0.85)?'Registrado. Caminho confirmado: resolvido sem subir para você.':'Registrado. Mais um teste a favor. Com dez usos e bom resultado, o caminho fica confirmado.'}
+if(a==='nao'){pp[i][0]++;S.us=null;S.msg='Registrado. Se continuar falhando, este caminho volta para a sua revisão.'}
+rDec()});
+
+/* 4 plataforma */
+const D=[{"id": "dir", "nome": "Direção", "subs": [{"nome": "Hoje", "titulo": "Três decisões esperam por você. O resto a equipe resolveu.", "sub": "Só chega aqui o que ainda depende do seu critério.", "kpis": [{"n": "9", "l": "casos subiram na semana"}, {"n": "78%", "l": "resolvido sem você"}, {"n": "46", "l": "respostas guardadas"}], "cols": ["Assunto", "Quem subiu", "Situação", "Sua ação"], "rows": [{"a": "Escala antiga até março na Rede Sabor da Orla", "b": "Líder Trabalhista", "c": "Sem caso parecido", "d": "Decidir"}, {"a": "Parecer societário fora do escopo", "b": "Líder Contratos", "c": "Resposta 12 cobre em parte", "d": "Decidir"}, {"a": "Repasse da CBS no cardápio", "b": "Líder Tributário", "c": "Vale para 84 clientes", "d": "Decidir"}, {"a": "7 contatos sem resposta há 30 min", "b": "Comercial", "c": "Alerta", "d": "Ver"}], "flui": "Sua resposta fica guardada, vira tarefa no departamento dono e posição na carteira.", "hoje": "WhatsApp, corredor e a sua memória."}, {"nome": "Decisões", "titulo": "O que você já decidiu, escrito uma vez.", "sub": "Cada resposta nasceu de um caso que subiu. Exemplos montados do seu conteúdo público.", "kpis": [{"n": "46", "l": "respostas"}, {"n": "204", "l": "vezes usadas no mês"}, {"n": "3", "l": "aguardando revisão"}], "cols": ["Assunto", "Decisão", "Quem aplica", "Uso"], "rows": [{"a": "12 · Escopo", "b": "Fora da assessoria: recusar ou cobrar acima de [SEU PISO]", "c": "Líder", "d": "14"}, {"a": "23 · PJ", "b": "Contrato próprio e termo de ética. Com subordinação, CLT", "c": "Líder", "d": "31"}, {"a": "31 · Pagamento", "b": "Nada pago sem política escrita e recibo", "c": "Analista", "d": "27"}, {"a": "41 · Jornada 5x2", "b": "Alinhamento e aditivo antes de mexer no quadro", "c": "Líder", "d": "61"}], "flui": "As respostas orientam o atendimento, viram checklist de entrega e trilha de treinamento.", "hoje": "Em lugar nenhum. Está na sua cabeça."}, {"nome": "Quem decide", "titulo": "Quem decide o quê, sem perguntar.", "sub": "Você aprova linha por linha na imersão.", "kpis": [{"n": "3", "l": "tipos de caso chegam a você"}, {"n": "6", "l": "ficam com os líderes"}, {"n": "100%", "l": "registrado"}], "cols": ["Tipo de caso", "Analista", "Líder", "Você"], "rows": [{"a": "Dúvida com resposta guardada", "b": "Resolve", "c": "·", "d": "·"}, {"a": "Contratação PJ", "b": "Consulta", "c": "Decide", "d": "·"}, {"a": "Desconto em honorário", "b": "·", "c": "Consulta", "d": "Decide"}, {"a": "Posição do escritório em reforma", "b": "·", "c": "Consulta", "d": "Decide"}], "flui": "Essa divisão define para quem o caso vai em todos os departamentos.", "hoje": "Não existe escrita."}, {"nome": "Metas 2027", "titulo": "R$ 4,5 milhões no ano. R$ 375 mil por mês.", "sub": "O painel mostra o que cada frente precisa fechar para a conta fechar.", "kpis": [{"n": "R$ 375 mil", "l": "por mês"}, {"n": "[SUA BASE]", "l": "honorários fixos hoje"}, {"n": "[CALCULADO]", "l": "falta fechar por mês"}], "cols": ["Frente", "Meta do mês", "Realizado", "Ritmo"], "rows": [{"a": "Assessoria mensal", "b": "[META]", "c": "[REAL]", "d": "lido do Financeiro"}, {"a": "Tributário", "b": "[META]", "c": "[REAL]", "d": "lido do Financeiro"}, {"a": "Marcas", "b": "[META]", "c": "[REAL]", "d": "lido do Financeiro"}, {"a": "Educação", "b": "[META]", "c": "[REAL]", "d": "lido das assinaturas"}], "flui": "Realizado vem do Financeiro e do Comercial. Ninguém digita meta batida.", "hoje": "Planilha, quando alguém atualiza."}]}, {"id": "com", "nome": "Comercial", "subs": [{"nome": "Chegada", "titulo": "De onde chegou cada contato.", "sub": "Evento presencial entra por QR de cada palestra. Telefone e balcão entram em 20 segundos.", "kpis": [{"n": "64", "l": "contatos na semana"}, {"n": "6", "l": "canais"}, {"n": "11 min", "l": "primeira resposta"}], "cols": ["Canal", "Contatos", "Em reunião", "Fechou"], "rows": [{"a": "Palestras e eventos", "b": "22", "c": "10", "d": "3"}, {"a": "Instagram, direct e link", "b": "17", "c": "5", "d": "1"}, {"a": "Indicação de cliente", "b": "9", "c": "6", "d": "1"}, {"a": "Parceiros e mentorias", "b": "8", "c": "2", "d": "0"}], "flui": "O canal acompanha o contato até o contrato. O Marketing lê daqui qual conteúdo vendeu.", "hoje": "Ninguém sabe ao certo."}, {"nome": "Funil", "titulo": "SDR qualifica, closer fecha. O processo é o seu.", "sub": "Qualificado segue o seu critério: setor, colaboradores e unidades.", "kpis": [{"n": "38", "l": "qualificados"}, {"n": "19 de 24", "l": "reuniões feitas"}, {"n": "5", "l": "fechados"}], "cols": ["Etapa", "Quantos", "Tempo médio", "Parado"], "rows": [{"a": "Qualificado", "b": "38", "c": "1 dia", "d": "4"}, {"a": "Reunião marcada", "b": "24", "c": "3 dias", "d": "2"}, {"a": "Proposta", "b": "12", "c": "5 dias", "d": "3"}, {"a": "Fechado", "b": "5", "c": "11 dias do contato", "d": "·"}], "flui": "Contrato fechado abre o cliente na Assessoria e a cobrança no Financeiro, sem redigitar.", "hoje": "Quadro do AdvBox ou planilha."}, {"nome": "SDRs e closers", "titulo": "A equipe, no escritório ou em casa.", "sub": "Registro por toque. O painel é consequência do trabalho.", "kpis": [{"n": "8 min", "l": "melhor resposta"}, {"n": "19 min", "l": "pior resposta"}, {"n": "52 min", "l": "maior silêncio hoje"}], "cols": ["Quem", "Onde", "Atendeu", "Resultado"], "rows": [{"a": "SDR 1", "b": "Escritório", "c": "35 contatos", "d": "14 reuniões marcadas"}, {"a": "SDR 2", "b": "Em casa", "c": "29 contatos", "d": "10 reuniões marcadas"}, {"a": "Closer 1", "b": "Em casa", "c": "10 reuniões", "d": "4 fechados"}, {"a": "Closer 2", "b": "Escritório", "c": "9 reuniões", "d": "1 fechado"}], "flui": "Conversa do WhatsApp do escritório fica na ficha do contato, com hora de cada resposta.", "hoje": "Cobrança no grupo e confiança."}, {"nome": "Propostas", "titulo": "Proposta que sai do diagnóstico.", "sub": "O Raio-X da operação do cliente vira proposta com escopo e preço pelo seu critério.", "kpis": [{"n": "12", "l": "propostas abertas"}, {"n": "3", "l": "sem retorno há 5 dias"}, {"n": "42%", "l": "aceite no mês"}], "cols": ["Cliente", "Origem", "Valor mensal", "Situação"], "rows": [{"a": "Hamburgueria do Bessa", "b": "Palestra M100K", "c": "[VALOR]", "d": "Enviada há 2 dias"}, {"a": "Marmitaria Sol Nascente", "b": "Indicação", "c": "[VALOR]", "d": "Assinatura pendente"}, {"a": "Cantina Tambaú", "b": "Instagram", "c": "[VALOR]", "d": "Sem retorno há 5 dias"}, {"a": "Rede Sabor da Orla", "b": "Parceiro", "c": "[VALOR]", "d": "Aceita"}], "flui": "Proposta aceita gera contrato para assinatura digital e o plano de entregas do cliente.", "hoje": "Documento avulso e mensagem."}]}, {"id": "ass", "nome": "Assessoria", "subs": [{"nome": "Carteira", "titulo": "84 clientes, um por linha, com a saúde de cada um.", "sub": "Saúde junta entregas em dia, última reunião, pagamento e risco.", "kpis": [{"n": "84", "l": "clientes ativos"}, {"n": "7", "l": "pedem atenção"}, {"n": "5", "l": "renovam em 30 dias"}], "cols": ["Cliente", "Entregas", "Última reunião", "Saúde"], "rows": [{"a": "Rede Sabor da Orla, 4 unidades", "b": "9 de 10", "c": "há 6 dias", "d": "Boa"}, {"a": "Brasa Burger", "b": "4 de 7", "c": "há 41 dias", "d": "Atenção"}, {"a": "Marmitaria Sol Nascente", "b": "7 de 7", "c": "há 12 dias", "d": "Boa"}, {"a": "Cantina Tambaú", "b": "3 de 6", "c": "há 58 dias", "d": "Risco de saída"}], "flui": "Atraso de entrega ou de pagamento muda a saúde na hora e avisa o líder.", "hoje": "O AdvBox enxerga processo e tarefa. O cliente de contrato mensal fica fora do quadro."}, {"nome": "Entregas", "titulo": "O que o escritório entrega a cada cliente no mês.", "sub": "Cada tipo de documento tem padrão. A controladoria revisa uma parte por sorteio.", "kpis": [{"n": "37", "l": "entregas na semana"}, {"n": "34", "l": "aprovadas de primeira"}, {"n": "3", "l": "voltaram"}], "cols": ["Entrega", "Cliente", "Responsável", "Situação"], "rows": [{"a": "Regimento interno", "b": "Brasa Burger", "c": "Analista 2", "d": "Voltou: falta cláusula de câmeras"}, {"a": "Aditivo de jornada", "b": "Rede Sabor da Orla", "c": "Analista 1", "d": "Aprovada"}, {"a": "Política de premiação", "b": "Marmitaria Sol Nascente", "c": "Analista 3", "d": "Em revisão"}, {"a": "Contrato individual", "b": "Cantina Tambaú", "c": "Analista 2", "d": "Aprovada"}], "flui": "Entrega concluída aparece no Portal do Empresário e alimenta a renovação.", "hoje": "Tarefa no AdvBox, sem padrão de qualidade por documento."}, {"nome": "Reformas", "titulo": "Uma posição sua. A carteira inteira adequada.", "sub": "Cada mudança de lei vira posição, lista de afetados e o que falta entregar.", "kpis": [{"n": "5", "l": "mudanças acompanhadas"}, {"n": "61 de 84", "l": "adequados à 5x2"}, {"n": "23 de 84", "l": "prontos para a CBS"}], "cols": ["Mudança", "Marco", "Adequados", "Falta"], "rows": [{"a": "Fim da escala 6x1", "b": "42 horas desde 16/12/2026", "c": "61 de 84", "d": "23 aditivos"}, {"a": "Reforma tributária", "b": "CBS em 01/01/2027", "c": "23 de 84", "d": "Sua posição"}, {"a": "NR-1, riscos psicossociais", "b": "Em vigor desde 26/05/2026", "c": "40 de 84", "d": "44 programas"}, {"a": "Pejotização, Tema 1389", "b": "Sem tese no STF", "c": "70 de 84", "d": "14 pareceres"}], "flui": "A posição registrada na Direção gera a entrega para cada cliente afetado.", "hoje": "Vídeo no Instagram e controle na cabeça."}, {"nome": "Raio-X", "titulo": "Diagnóstico da operação do cliente em 15 minutos.", "sub": "O dono responde no celular. Sai o risco em reais e o plano de adequação.", "kpis": [{"n": "18", "l": "diagnósticos no mês"}, {"n": "R$ 15 mil", "l": "custo médio por colaborador na Justiça, número seu"}, {"n": "11", "l": "viraram proposta"}], "cols": ["Operação", "Colaboradores", "Maior falha", "Risco estimado"], "rows": [{"a": "Hamburgueria do Bessa", "b": "14", "c": "Sem registro de ponto", "d": "[CALCULADO]"}, {"a": "Açaí Ponta Verde", "b": "8", "c": "Motoboy sem contrato", "d": "[CALCULADO]"}, {"a": "Pizzaria Jaguaribe", "b": "22", "c": "EPI sem certificado", "d": "[CALCULADO]"}, {"a": "Bistrô Boa Viagem", "b": "17", "c": "PJ com horário fixo", "d": "[CALCULADO]"}], "flui": "Vira proposta no Comercial e, fechando, o plano de entregas do cliente.", "hoje": "Conversa de reunião e anotação."}, {"nome": "Pasta de prova", "titulo": "A defesa pronta antes de existir o processo.", "sub": "Por colaborador do cliente: contrato, ponto, EPI, advertências e termos.", "kpis": [{"n": "1.204", "l": "colaboradores acompanhados"}, {"n": "81%", "l": "com pasta completa"}, {"n": "9", "l": "clientes abaixo de 60%"}], "cols": ["Cliente", "Colaboradores", "Pasta completa", "Falta mais"], "rows": [{"a": "Rede Sabor da Orla", "b": "96", "c": "88%", "d": "Termo de câmeras"}, {"a": "Brasa Burger", "b": "14", "c": "57%", "d": "Ficha de EPI"}, {"a": "Marmitaria Sol Nascente", "b": "21", "c": "95%", "d": "·"}, {"a": "Cantina Tambaú", "b": "12", "c": "41%", "d": "Registro de ponto"}], "flui": "Quando chega ação, o Contencioso abre com os documentos já anexados.", "hoje": "Pasta digital por cliente, sem visão do que falta."}]}, {"id": "con", "nome": "Contencioso", "subs": [{"nome": "Processos", "titulo": "Todos os processos, com dono e próximo passo.", "sub": "Andamentos entram sozinhos por um provedor de dados dos tribunais.", "kpis": [{"n": "312", "l": "processos ativos"}, {"n": "14", "l": "novos no mês"}, {"n": "6", "l": "sem movimento há 90 dias"}], "cols": ["Processo", "Cliente", "Fase", "Próximo passo"], "rows": [{"a": "Reclamação trabalhista 0001", "b": "Brasa Burger", "c": "Instrução", "d": "Audiência em 14/01"}, {"a": "Reclamação trabalhista 0002", "b": "Cantina Tambaú", "c": "Recurso", "d": "Contrarrazões até 22/12"}, {"a": "Execução fiscal 0003", "b": "Pizzaria Jaguaribe", "c": "Transação", "d": "Proposta em análise"}, {"a": "Reclamação trabalhista 0004", "b": "Rede Sabor da Orla", "c": "Defesa", "d": "Pasta de prova anexada"}], "flui": "Cada ação aponta a falha de origem e devolve uma resposta ou entrega para a Assessoria.", "hoje": "AdvBox. É o que ele faz melhor."}, {"nome": "Prazos", "titulo": "Prazo não admite erro.", "sub": "Intimação lida, prazo calculado, dono definido e dupla conferência.", "kpis": [{"n": "23", "l": "prazos na semana"}, {"n": "0", "l": "vencidos"}, {"n": "2", "l": "vencem hoje"}], "cols": ["Prazo", "Processo", "Responsável", "Vence"], "rows": [{"a": "Contrarrazões", "b": "0002 · Cantina Tambaú", "c": "Advogado 1", "d": "22/12"}, {"a": "Manifestação", "b": "0003 · Pizzaria Jaguaribe", "c": "Advogado 3", "d": "23/12"}, {"a": "Defesa", "b": "0004 · Rede Sabor da Orla", "c": "Advogado 2", "d": "07/01"}, {"a": "Réplica", "b": "0005 · Empório Cabo Branco", "c": "Advogado 1", "d": "09/01"}], "flui": "Prazo aparece na agenda do responsável e no painel do líder.", "hoje": "AdvBox. Migra por último e roda em dobro por 60 dias."}, {"nome": "Audiências", "titulo": "Audiência, preposto e testemunha na mesma linha.", "sub": "Convite na agenda conectada. Lembrete ao cliente pelo WhatsApp do escritório.", "kpis": [{"n": "9", "l": "audiências em janeiro"}, {"n": "2", "l": "sem preposto confirmado"}, {"n": "1", "l": "conflito de agenda"}], "cols": ["Data", "Processo", "Quem vai", "Preparo"], "rows": [{"a": "14/01 09h", "b": "0001 · Brasa Burger", "c": "Advogado 2", "d": "Preposto confirmado"}, {"a": "16/01 14h", "b": "0006 · Açaí Ponta Verde", "c": "Advogado 1", "d": "Falta testemunha"}, {"a": "21/01 10h", "b": "0007 · Bistrô Boa Viagem", "c": "Advogado 3", "d": "Preposto pendente"}, {"a": "28/01 11h", "b": "0008 · Marmitaria Sol Nascente", "c": "Advogado 2", "d": "Pronto"}], "flui": "Resultado da audiência atualiza o valor em risco e a saúde do cliente.", "hoje": "Agenda separada do processo."}, {"nome": "Valor em risco", "titulo": "Quanto está em jogo, por cliente.", "sub": "Risco provável, possível e remoto, revisto a cada movimento.", "kpis": [{"n": "[TOTAL]", "l": "risco provável da carteira"}, {"n": "R$ 5 mil", "l": "novo teto da justiça gratuita"}, {"n": "12", "l": "processos com risco revisto"}], "cols": ["Cliente", "Processos", "Risco provável", "Mudou"], "rows": [{"a": "Rede Sabor da Orla", "b": "4", "c": "[VALOR]", "d": "Caiu"}, {"a": "Brasa Burger", "b": "2", "c": "[VALOR]", "d": "Igual"}, {"a": "Cantina Tambaú", "b": "3", "c": "[VALOR]", "d": "Subiu"}, {"a": "Pizzaria Jaguaribe", "b": "1", "c": "[VALOR]", "d": "Igual"}], "flui": "O cliente vê o próprio risco no Portal do Empresário. O Financeiro lê honorário de êxito.", "hoje": "Módulo de plano superior do AdvBox."}]}, {"id": "tri", "nome": "Tributário e Marcas", "subs": [{"nome": "Regime 2027", "titulo": "Cada cliente com o regime decidido antes de janeiro.", "sub": "A decisão é do advogado com o contador. A plataforma mostra quem ainda não decidiu.", "kpis": [{"n": "84", "l": "clientes"}, {"n": "23", "l": "com revisão feita"}, {"n": "61", "l": "sem revisão"}], "cols": ["Cliente", "Regime hoje", "Revisão", "Situação"], "rows": [{"a": "Rede Sabor da Orla", "b": "Lucro presumido", "c": "Feita", "d": "Posição entregue"}, {"a": "Brasa Burger", "b": "Simples", "c": "Pendente", "d": "Aguardando contador"}, {"a": "Pizzaria Jaguaribe", "b": "Simples", "c": "Feita", "d": "Reunião marcada"}, {"a": "Açaí Ponta Verde", "b": "Simples", "c": "Pendente", "d": "Sem dados"}], "flui": "A revisão vira entrega na Assessoria e pauta de conteúdo no Marketing.", "hoje": "Controle manual do setor novo."}, {"nome": "Transação", "titulo": "Dívida tributária da carteira, com oportunidade apontada.", "sub": "Quem deve, quanto e qual edital serve.", "kpis": [{"n": "17", "l": "clientes com dívida"}, {"n": "6", "l": "em negociação"}, {"n": "[TOTAL]", "l": "redução obtida"}], "cols": ["Cliente", "Dívida", "Caminho", "Situação"], "rows": [{"a": "Pizzaria Jaguaribe", "b": "[VALOR]", "c": "Transação por adesão", "d": "Proposta em análise"}, {"a": "Cantina Tambaú", "b": "[VALOR]", "c": "Parcelamento", "d": "Em pagamento"}, {"a": "Empório Cabo Branco", "b": "[VALOR]", "c": "Transação individual", "d": "Levantando documentos"}, {"a": "Bistrô Boa Viagem", "b": "[VALOR]", "c": "A definir", "d": "Diagnóstico"}], "flui": "Acordo fechado gera parcelas no Financeiro do cliente e honorário de êxito no seu.", "hoje": "Planilha do setor."}, {"nome": "Marcas", "titulo": "Nenhuma marca de cliente vence sem aviso.", "sub": "Pedido, concessão e renovação de dez anos, com aviso de marca parecida.", "kpis": [{"n": "58", "l": "marcas acompanhadas"}, {"n": "4", "l": "renovam em 12 meses"}, {"n": "2", "l": "oposições abertas"}], "cols": ["Marca", "Cliente", "Situação no INPI", "Prazo"], "rows": [{"a": "Brasa Burger", "b": "Brasa Burger", "c": "Concedida", "d": "Renova em 2034"}, {"a": "Sabor da Orla", "b": "Rede Sabor da Orla", "c": "Pedido em exame", "d": "Acompanhar"}, {"a": "Sol Nascente", "b": "Marmitaria Sol Nascente", "c": "Oposição recebida", "d": "Responder até 30/01"}, {"a": "Cantina Tambaú", "b": "Cantina Tambaú", "c": "Sem pedido", "d": "Oferecer registro"}], "flui": "Cliente sem registro vira oportunidade no Comercial.", "hoje": "Agenda e lembrete manual."}]}, {"id": "fin", "nome": "Financeiro", "subs": [{"nome": "Honorários mensais", "titulo": "Honorário mensal, contrato por contrato.", "sub": "O método é de quem cuida do departamento. A plataforma tira a digitação.", "kpis": [{"n": "[SUA BASE]", "l": "honorários fixos por mês"}, {"n": "5", "l": "contratos novos no mês"}, {"n": "2", "l": "saídas no mês"}], "cols": ["Cliente", "Honorário", "Reajuste", "Situação"], "rows": [{"a": "Rede Sabor da Orla", "b": "[VALOR]", "c": "Março", "d": "Em dia"}, {"a": "Brasa Burger", "b": "[VALOR]", "c": "Julho", "d": "Atraso de 8 dias"}, {"a": "Marmitaria Sol Nascente", "b": "[VALOR]", "c": "Maio", "d": "Em dia"}, {"a": "Cantina Tambaú", "b": "[VALOR]", "c": "Janeiro", "d": "Reajuste a aplicar"}], "flui": "Nasce do contrato fechado no Comercial. Atraso muda a saúde do cliente na Assessoria.", "hoje": "Financeiro do AdvBox ou planilha."}, {"nome": "Cobrança", "titulo": "Boleto e Pix emitidos e cobrados sem ninguém lembrar.", "sub": "Avisos de cobrança em sequência, com o tom do escritório, aprovada por quem cuida.", "kpis": [{"n": "96%", "l": "recebido no vencimento"}, {"n": "3", "l": "em atraso"}, {"n": "[VALOR]", "l": "a receber no mês"}], "cols": ["Cliente", "Valor", "Vencimento", "Aviso"], "rows": [{"a": "Brasa Burger", "b": "[VALOR]", "c": "11/12", "d": "2º aviso enviado"}, {"a": "Cantina Tambaú", "b": "[VALOR]", "c": "15/12", "d": "1º aviso enviado"}, {"a": "Açaí Ponta Verde", "b": "[VALOR]", "c": "18/12", "d": "Vence hoje"}, {"a": "Pizzaria Jaguaribe", "b": "[VALOR]", "c": "20/12", "d": "A vencer"}], "flui": "Pagamento baixa sozinho pela leitura do extrato.", "hoje": "Emissão e cobrança manuais."}, {"nome": "Extrato", "titulo": "O extrato do banco lido sozinho, todo dia.", "sub": "Conexão autorizada pelo escritório no próprio banco. Só leitura.", "kpis": [{"n": "214", "l": "lançamentos no mês"}, {"n": "201", "l": "conferidos sozinhos"}, {"n": "13", "l": "para conferir"}], "cols": ["Lançamento", "Valor", "Casou com", "Situação"], "rows": [{"a": "Pix recebido", "b": "[VALOR]", "c": "Honorário Rede Sabor da Orla", "d": "Conferido"}, {"a": "Boleto compensado", "b": "[VALOR]", "c": "Honorário Marmitaria Sol Nascente", "d": "Conferido"}, {"a": "Débito", "b": "[VALOR]", "c": "Assinatura de software", "d": "Conferido"}, {"a": "Pix recebido", "b": "[VALOR]", "c": "Sem identificação", "d": "Conferir"}], "flui": "Alimenta o resultado e as metas da Direção.", "hoje": "Conferência de extrato linha por linha."}, {"nome": "Resultado", "titulo": "Resultado por área e por cliente.", "sub": "Quanto cada frente e cada contrato deixam, com as horas da equipe.", "kpis": [{"n": "[VALOR]", "l": "receita do mês"}, {"n": "[VALOR]", "l": "resultado"}, {"n": "4", "l": "clientes com margem negativa"}], "cols": ["Área", "Receita", "Custo direto", "Margem"], "rows": [{"a": "Assessoria", "b": "[VALOR]", "c": "[VALOR]", "d": "[%]"}, {"a": "Contencioso", "b": "[VALOR]", "c": "[VALOR]", "d": "[%]"}, {"a": "Tributário", "b": "[VALOR]", "c": "[VALOR]", "d": "[%]"}, {"a": "Educação", "b": "[VALOR]", "c": "[VALOR]", "d": "[%]"}], "flui": "Margem por cliente orienta o critério de preço e de recusa da Direção.", "hoje": "Relatório montado à mão no fim do mês."}]}, {"id": "mkt", "nome": "Marketing", "subs": [{"nome": "Painel", "titulo": "Os perfis em uma tela.", "sub": "Seguidores públicos de 19/12. O restante entra com a conexão dos perfis.", "kpis": [{"n": "30,3 mil", "l": "seguidores no seu perfil"}, {"n": "703", "l": "no perfil do escritório"}, {"n": "2 mil", "l": "visualizações num vídeo comum"}], "cols": ["Perfil", "Publicações na semana", "Alcance", "Contatos gerados"], "rows": [{"a": "@dramarianaalbuquerquee", "b": "5", "c": "[CONECTAR]", "d": "17"}, {"a": "@marianalbuquerqueadvocacia", "b": "3", "c": "[CONECTAR]", "d": "2"}, {"a": "Comunidade DPD", "b": "1", "c": "[CONECTAR]", "d": "6"}, {"a": "YouTube e TikTok", "b": "0", "c": "[CONECTAR]", "d": "0"}], "flui": "Contato gerado vem do Comercial. O painel mostra vídeo que vendeu, não só vídeo que viralizou.", "hoje": "Aplicativo do Instagram, perfil por perfil."}, {"nome": "Radar de perfis", "titulo": "O que os perfis do seu setor estão publicando.", "sub": "Você escolhe quem acompanhar: referências, parceiros e concorrentes.", "kpis": [{"n": "12", "l": "perfis acompanhados"}, {"n": "3", "l": "temas em alta na semana"}, {"n": "1", "l": "tema que você ainda não cobriu"}], "cols": ["Perfil", "Tema da semana", "Desempenho", "Você já falou?"], "rows": [{"a": "Referência A", "b": "Escala 5x2 na prática", "c": "Acima da média", "d": "Sim, 4 vídeos"}, {"a": "Referência B", "b": "Split payment", "c": "Acima da média", "d": "Sim, 1 vídeo"}, {"a": "Parceiro C", "b": "Contrato de franquia", "c": "Na média", "d": "Não"}, {"a": "Referência D", "b": "Reforma tributária no Simples", "c": "Acima da média", "d": "Sim, 2 vídeos"}], "flui": "Tema em alta sugere pauta e aponta a resposta guardada que responde.", "hoje": "Rolar o feed."}, {"nome": "Tendências", "titulo": "O que mudou na lei e o que o empresário está perguntando.", "sub": "Junta as reformas da Assessoria, as dúvidas do Portal e as perguntas dos contatos.", "kpis": [{"n": "5", "l": "mudanças de lei abertas"}, {"n": "41", "l": "dúvidas de clientes na semana"}, {"n": "9", "l": "sobre jornada"}], "cols": ["Assunto", "De onde veio o sinal", "Volume", "Sugestão"], "rows": [{"a": "Jornada 5x2", "b": "Dúvidas de clientes", "c": "9", "d": "Vídeo com a resposta 41"}, {"a": "CBS no cardápio", "b": "Contatos novos", "c": "6", "d": "Aguardar sua posição"}, {"a": "Motoboy", "b": "Processos novos", "c": "3", "d": "Reforçar o Raio-X"}, {"a": "Registro de marca", "b": "Radar de perfis", "c": "4", "d": "Oferta à carteira"}], "flui": "A dúvida real do cliente vira pauta. O conteúdo responde o que o escritório já sabe responder.", "hoje": "Intuição, que hoje funciona bem."}, {"nome": "Calendário", "titulo": "A pauta da semana, com dono e situação.", "sub": "Gravação, edição e publicação na mesma linha.", "kpis": [{"n": "5", "l": "vídeos por semana"}, {"n": "3", "l": "gravados"}, {"n": "1", "l": "atrasado"}], "cols": ["Dia", "Tema", "Formato", "Situação"], "rows": [{"a": "Segunda", "b": "Aditivo de jornada", "c": "Vídeo curto", "d": "Publicado"}, {"a": "Terça", "b": "O que eu faria se fosse advogada de uma rede", "c": "Quadro", "d": "Gravado"}, {"a": "Quarta", "b": "13º e férias coletivas", "c": "Vídeo curto", "d": "Edição"}, {"a": "Sexta", "b": "Bastidor da equipe", "c": "Foto", "d": "Atrasado"}], "flui": "Publicação marcada com o tema para medir o contato que gerou.", "hoje": "Conversa com quem edita."}]}, {"id": "esc", "nome": "Escritório", "subs": [{"nome": "Equipe", "titulo": "Carga e resultado por pessoa.", "sub": "O que cada um tem na mão hoje, em todos os departamentos.", "kpis": [{"n": "+15", "l": "pessoas, segundo você"}, {"n": "3", "l": "acima da carga"}, {"n": "2", "l": "em casa hoje"}], "cols": ["Pessoa", "Departamento", "Em aberto", "Carga"], "rows": [{"a": "Líder Trabalhista", "b": "Assessoria", "c": "18", "d": "Alta"}, {"a": "Analista 2", "b": "Assessoria", "c": "11", "d": "Normal"}, {"a": "Advogado 1", "b": "Contencioso", "c": "14", "d": "Alta"}, {"a": "SDR 2", "b": "Comercial", "c": "29", "d": "Normal"}], "flui": "A carga orienta para quem a próxima tarefa vai.", "hoje": "Pontuação de tarefas do AdvBox."}, {"nome": "Agenda", "titulo": "Uma agenda para reunião, audiência e palestra.", "sub": "Conectada à agenda que cada um já usa. Nada muda no celular de ninguém.", "kpis": [{"n": "31", "l": "compromissos na semana"}, {"n": "1", "l": "conflito"}, {"n": "4", "l": "palestras em janeiro"}], "cols": ["Quando", "Compromisso", "Quem", "Ligado a"], "rows": [{"a": "Seg 09h", "b": "Reunião de assessoria", "c": "Líder Trabalhista", "d": "Rede Sabor da Orla"}, {"a": "Ter 14h", "b": "Reunião comercial", "c": "Closer 1", "d": "Hamburgueria do Bessa"}, {"a": "Qua 09h", "b": "Audiência", "c": "Advogado 2", "d": "Processo 0001"}, {"a": "Sex 19h", "b": "Palestra", "c": "Você", "d": "QR do evento criado"}], "flui": "Reunião feita atualiza o funil ou a saúde do cliente.", "hoje": "Agenda de cada um, sem ligação com o cliente."}, {"nome": "Qualidade", "titulo": "Padrão por tipo de documento.", "sub": "A controladoria revisa uma parte por sorteio e o erro repetido vira ajuste no modelo.", "kpis": [{"n": "92%", "l": "aprovado de primeira"}, {"n": "3", "l": "devoluções na semana"}, {"n": "1", "l": "erro repetido"}], "cols": ["Documento", "Revisados", "Aprovados", "Erro mais comum"], "rows": [{"a": "Regimento interno", "b": "8", "c": "6", "d": "Cláusula de câmeras"}, {"a": "Contrato individual", "b": "12", "c": "11", "d": "Jornada"}, {"a": "Política de premiação", "b": "5", "c": "5", "d": "·"}, {"a": "Aditivo de jornada", "b": "12", "c": "12", "d": "·"}], "flui": "Erro repetido volta como ajuste de modelo e ponto de treinamento.", "hoje": "Revisão sem registro."}, {"nome": "Treinamento", "titulo": "Gente nova produzindo em semanas.", "sub": "As respostas guardadas viram trilha. Serve para quem está em João Pessoa, em São Paulo ou em casa.", "kpis": [{"n": "3", "l": "trilhas"}, {"n": "2", "l": "pessoas em formação"}, {"n": "12 dias", "l": "até a primeira entrega aprovada"}], "cols": ["Trilha", "Etapas", "Quem está", "Avanço"], "rows": [{"a": "Analista de assessoria", "b": "14", "c": "Analista 4", "d": "9 de 14"}, {"a": "SDR", "b": "8", "c": "SDR 2", "d": "8 de 8"}, {"a": "Closer", "b": "10", "c": "Closer 2", "d": "6 de 10"}, {"a": "Controladoria", "b": "7", "c": "·", "d": "·"}], "flui": "A trilha usa casos reais do escritório, sem nome de cliente.", "hoje": "Ensinar um por um."}]}, {"id": "edu", "nome": "Educação", "subs": [{"nome": "Membros", "titulo": "A comunidade DPD com casa própria.", "sub": "Assinatura, renovação e acesso em um lugar.", "kpis": [{"n": "[MEMBROS]", "l": "assinantes"}, {"n": "R$ 115", "l": "plano mensal"}, {"n": "[%]", "l": "renovam"}], "cols": ["Plano", "Valor", "Assinantes", "Renovação"], "rows": [{"a": "Mensal", "b": "R$ 115", "c": "[N]", "d": "[%]"}, {"a": "Trimestral", "b": "R$ 300", "c": "[N]", "d": "[%]"}, {"a": "Semestral", "b": "R$ 510", "c": "[N]", "d": "[%]"}, {"a": "Mentoria individual", "b": "[VALOR]", "c": "[N]", "d": "·"}], "flui": "Assinatura entra no Financeiro. Quem não acessa há 20 dias recebe contato.", "hoje": "Página do Canva, grupo e controle manual."}, {"nome": "Encontros", "titulo": "Um encontro por mês, com replay e material.", "sub": "Agenda, presença e gravação no mesmo lugar.", "kpis": [{"n": "1", "l": "encontro por mês"}, {"n": "[N]", "l": "presentes no último"}, {"n": "[N]", "l": "viram o replay"}], "cols": ["Encontro", "Tema", "Convidado", "Situação"], "rows": [{"a": "Janeiro", "b": "Financeiro do escritório", "c": "Convidado", "d": "Agendado"}, {"a": "Dezembro", "b": "Comercial com SDR e closer", "c": "Você", "d": "Replay no ar"}, {"a": "Novembro", "b": "Gestão de equipe", "c": "Convidado", "d": "Replay no ar"}, {"a": "Outubro", "b": "Posicionamento", "c": "Você", "d": "Replay no ar"}], "flui": "O tema mais assistido orienta o próximo encontro.", "hoje": "Link de reunião e pasta de arquivos."}, {"nome": "Biblioteca", "titulo": "O seu método, publicado.", "sub": "Respostas e modelos do escritório, sem dado de cliente, viram material para o aluno.", "kpis": [{"n": "46", "l": "respostas prontas para virar aula"}, {"n": "14", "l": "modelos"}, {"n": "3", "l": "trilhas"}], "cols": ["Material", "Origem", "Formato", "Acessos"], "rows": [{"a": "Como precificar fora do escopo", "b": "Resposta 12", "c": "Aula curta", "d": "[N]"}, {"a": "Rotina de SDR em advocacia", "b": "Trilha do Comercial", "c": "Roteiro", "d": "[N]"}, {"a": "Modelo de regimento interno", "b": "Padrão de qualidade", "c": "Documento", "d": "[N]"}, {"a": "Painel da sócia", "b": "Direção", "c": "Demonstração", "d": "[N]"}], "flui": "O que o escritório vive vira o que a comunidade aprende. Você não produz duas vezes.", "hoje": "Material solto."}]}, {"id": "cnx", "nome": "Conexões", "subs": [{"nome": "O que conecta", "titulo": "Tudo que já existe entra por conexão. Ninguém redigita.", "sub": "Cada conexão entra em uma onda do projeto.", "kpis": [{"n": "6", "l": "conexões"}, {"n": "0", "l": "senhas guardadas pela Melazzo"}, {"n": "3", "l": "ondas"}], "cols": ["Conexão", "Como", "O que entra sozinho", "Onda"], "rows": [{"a": "WhatsApp do escritório", "b": "Número oficial, pela plataforma da Meta", "c": "Conversa na ficha do contato e do cliente", "d": "1"}, {"a": "Agenda", "b": "Google ou Microsoft", "c": "Reuniões, audiências e palestras", "d": "1"}, {"a": "Instagram", "b": "Conta profissional", "c": "Alcance e publicações dos perfis", "d": "2"}, {"a": "Banco", "b": "Autorização no próprio banco, só leitura", "c": "Extrato para conferência", "d": "2"}], "flui": "Cada conexão alimenta mais de um departamento.", "hoje": "Cada ferramenta com o seu login."}, {"nome": "Tribunais e AdvBox", "titulo": "A migração do que não admite erro.", "sub": "Andamentos e publicações por provedor de dados dos tribunais. AdvBox em paralelo até os dois baterem.", "kpis": [{"n": "60 dias", "l": "rodando em dobro"}, {"n": "100%", "l": "dos prazos conferidos nos dois"}, {"n": "0", "l": "prazo perdido como condição"}], "cols": ["Passo", "O que acontece", "Quem confere", "Condição para avançar"], "rows": [{"a": "Carga", "b": "Clientes, processos e histórico vêm do AdvBox", "c": "Melazzo e controladoria", "d": "Totais batem"}, {"a": "Paralelo", "b": "Prazos correm nos dois sistemas", "c": "Advogado responsável", "d": "60 dias sem divergência"}, {"a": "Corte", "b": "AdvBox passa a consulta", "c": "Você", "d": "Sua aprovação por escrito"}, {"a": "Arquivo", "b": "Histórico exportado e guardado", "c": "Controladoria", "d": "Cópia conferida"}], "flui": "Processo migrado liga com cliente, pasta de prova e valor em risco.", "hoje": "AdvBox sozinho."}]}];
+function rPlat(){const dep=D[S.d]||D[0];const x=dep.subs[S.s]||dep.subs[0];
+$('deps').innerHTML=D.map((d,i)=>'<button class="tab'+(i===S.d?' on':'')+'" role="tab" aria-selected="'+(i===S.d)+'" data-dep="'+i+'">'+d.nome+'</button>').join('');
+$('subs').innerHTML=dep.subs.map((s,i)=>'<button class="tab sub'+(s===x?' on':'')+'" data-sub="'+i+'">'+s.nome+'</button>').join('');
+$('tela').innerHTML='<div><div class="lb">'+dep.nome+' · '+x.nome+'</div><h3 class="h2" style="font-size:clamp(20px,2.6vw,28px);margin-top:4px">'+x.titulo+'</h3><p class="mu" style="margin-top:4px;max-width:760px">'+x.sub+'</p></div><div class="row">'+x.kpis.map((k)=>'<div class="cd kpi"><div class="kn">'+k.n+'</div><div class="mu" style="font-size:13px">'+k.l+'</div></div>').join('')+'</div><div class="cd tw"><table><thead><tr>'+x.cols.map((c)=>'<th>'+c+'</th>').join('')+'</tr></thead><tbody>'+x.rows.map((r)=>'<tr><td style="font-weight:500">'+r.a+'</td><td>'+r.b+'</td><td>'+r.c+'</td><td style="color:var(--au);font-weight:600">'+r.d+'</td></tr>').join('')+'</tbody></table></div><div class="row"><div class="cd" style="flex:1 1 320px;border-color:var(--au)"><div class="lb">O que isso alimenta</div><p style="font-size:14px;margin-top:6px">'+x.flui+'</p></div><div class="cd" style="flex:1 1 320px"><div class="lb" style="color:var(--mu)">Onde isso está hoje</div><p style="font-size:14px;margin-top:6px">'+x.hoje+'</p></div></div>'}
+$('deps').addEventListener('click',(e)=>{const b=e.target.closest('[data-dep]');if(b){S.d=+b.dataset.dep;S.s=0;rPlat()}});
+$('subs').addEventListener('click',(e)=>{const b=e.target.closest('[data-sub]');if(b){S.s=+b.dataset.sub;rPlat()}});
+
+/* 5 calculadoras */
+class DCLogic{constructor(){this.state=S.calc}setState(o){Object.assign(this.state,o);rCalc()}}
+const Calc=(class Component extends DCLogic {
+renderVals() {
+const P = [
+{ nome: 'Marmitaria', regime: 'Simples', n: 8, sal: 1700, dias: 6, fat: 90000, alc: 0, b2b: 35, rot: 60, pasta: 40, lucro: 18000, socios: 1 },
+{ nome: 'Hamburgueria com delivery', regime: 'Simples', n: 14, sal: 1800, dias: 6, fat: 180000, alc: 10, b2b: 5, rot: 70, pasta: 45, lucro: 30000, socios: 2 },
+{ nome: 'Rede com 4 unidades', regime: 'Presumido', n: 96, sal: 1900, dias: 7, fat: 1400000, alc: 15, b2b: 10, rot: 65, pasta: 70, lucro: 70000, socios: 2 },
+{ nome: 'Bar e noite', regime: 'Presumido', n: 22, sal: 1800, dias: 5, fat: 320000, alc: 55, b2b: 0, rot: 80, pasta: 35, lucro: 55000, socios: 2 },
+{ nome: 'Franquia ou cozinha de entrega', regime: 'Simples', n: 11, sal: 1700, dias: 7, fat: 140000, alc: 0, b2b: 15, rot: 75, pasta: 50, lucro: 20000, socios: 1 }
+];
+const M = {
+n: ['Colaboradores', 2, 'int'], sal: ['Salário médio', 100, 'brl'], enc: ['Encargos sobre a folha', 5, 'pct'], dias: ['Dias abertos por semana', 1, 'int'],
+rot: ['Rotatividade por ano', 5, 'pct'], aciona: ['Desligados que entram com ação', 5, 'pct'], cond: ['Custo médio por ação', 1000, 'brl'], pasta: ['Colaboradores com pasta completa', 5, 'pct'], red: ['Redução do custo com prova completa', 5, 'pct'],
+fat: ['Faturamento mensal', 10000, 'brl'], alc: ['Parte da venda em bebida alcoólica', 5, 'pct'], b2b: ['Parte vendida a empresas', 5, 'pct'],
+cartao: ['Recebido por cartão e Pix', 5, 'pct'], prazo: ['Dias até pagar o tributo hoje', 5, 'int'],
+lucro: ['Lucro distribuído por sócio no mês', 5000, 'brl'], socios: ['Sócios', 1, 'int'],
+base: ['Honorários fixos por mês hoje', 10000, 'brl'], ticket: ['Honorário mensal médio', 250, 'brl'], churn: ['Contratos que saem por mês', 1, 'pct']
+};
+const C = [
+{ nome: 'Jornada 42 e 40 horas', area: 'Trabalhista', keys: ['n', 'sal', 'enc', 'dias'] },
+{ nome: 'Passivo oculto', area: 'Trabalhista', keys: ['n', 'rot', 'aciona', 'cond', 'pasta', 'red'] },
+{ nome: 'Cardápio e CBS 2027', area: 'Tributário', keys: ['fat', 'alc', 'b2b'] },
+{ nome: 'Caixa no split payment', area: 'Financeiro', keys: ['fat', 'alc', 'cartao', 'prazo'] },
+{ nome: 'Retirada dos sócios', area: 'Sócio', keys: ['lucro', 'socios'] },
+{ nome: 'Meta do seu escritório', area: 'MA Advocacia', keys: ['base', 'ticket', 'churn'] }
+];
+const pi = this.state.p || 0;
+const ci = this.state.c || 0;
+const ov = this.state.ov || {};
+const prof = P[pi];
+const D = Object.assign({ enc: prof.regime === 'Simples' ? 35 : 65, aciona: 20, cond: 15000, red: 60, cartao: 80, prazo: 25, base: 150000, ticket: 2500, churn: 2 }, prof);
+const v = Object.assign({}, D, ov);
+const brl = (x) => 'R$ ' + Math.round(x).toLocaleString('pt-BR');
+const num = (x, d) => x.toLocaleString('pt-BR', { minimumFractionDigits: d || 0, maximumFractionDigits: d || 0 });
+const fmt = (k) => M[k][2] === 'brl' ? brl(v[k]) : M[k][2] === 'pct' ? num(v[k]) + '%' : num(v[k]);
+const set = (k, d) => () => { const nv = Math.max(0, v[k] + d); const o = Object.assign({}, ov); o[k] = nv; this.setState({ ov: o }); };
+const calc = C[ci];
+let k = []; let leitura = ''; let acao = ''; let fonte = '';
+if (ci === 0) {
+const h42 = v.n * 2; const h40 = v.n * 4;
+const c42 = h42 * 4.345 * (v.sal / 210) * (1 + v.enc / 100);
+const c40 = h40 * 4.345 * (v.sal / 200) * (1 + v.enc / 100);
+k = [[num(h42) + ' h', 'saem da escala por semana, desde 16/12/2026'], [brl(c42), 'por mês para repor contratando'], [num(h40) + ' h', 'saem por semana a partir de 16/12/2027'], [brl(c40), 'por mês para repor em 2028'], [num(h40 / 40, 1), 'contratações equivalentes até 2028']];
+leitura = v.dias >= 6 ? 'Casa aberta ' + v.dias + ' dias por semana: a segunda folga não fecha sem rodízio. O custo aparece em contratação, em hora extra ou em horário reduzido. A escolha é do dono, com o número na mão.' : 'Casa aberta ' + v.dias + ' dias: as duas folgas cabem no calendário. O ajuste é de horas por dia e de aditivo.';
+acao = 'Gera a escala no Montador 5x2 e o aditivo de cada colaborador para o advogado revisar.';
+fonte = 'Supõe equipe hoje em 44 horas. EC 141/2026 e Decreto 13.173/2026: divisor 210 para 42 horas e 200 para 40 horas. Convenção coletiva do setor pode mudar a conta.';
+}
+if (ci === 1) {
+const saidas = v.n * v.rot / 100; const acoes = saidas * v.aciona / 100;
+const hoje = acoes * v.cond * (1 - (v.pasta / 100) * (v.red / 100));
+const alvo = acoes * v.cond * (1 - 0.95 * (v.red / 100));
+k = [[num(saidas, 1), 'desligamentos por ano'], [num(acoes, 1), 'ações esperadas por ano'], [brl(hoje), 'exposição anual com a pasta de hoje'], [brl(alvo), 'exposição com 95% de pasta completa'], [brl(Math.max(0, hoje - alvo)), 'diferença por ano']];
+leitura = 'Com ' + num(v.pasta) + '% de pasta completa, a operação carrega ' + brl(hoje) + ' por ano de risco. A diferença para 95% é o valor que a assessoria preventiva protege.';
+acao = 'Abre a lista do que falta na Pasta de Prova, por colaborador, e vira argumento de renovação com número.';
+fonte = 'Custo médio por ação: R$ 15 mil, número que a Dra. cita em público. Os demais parâmetros são hipóteses a calibrar com o histórico do escritório.';
+}
+const aliq = (1 - v.alc / 100) * 0.0624 + (v.alc / 100) * 0.104;
+if (ci === 2) {
+const cbs = v.fat * aliq; const hoje = v.fat * 0.0365; const dif = cbs - hoje;
+if (prof.regime === 'Simples') {
+k = [['No DAS', 'CBS em 2027 para quem fica no Simples'], [brl(cbs), 'CBS por mês se optar pelo regime regular'], [num(aliq * 100, 2) + '%', 'alíquota efetiva do cardápio'], [brl(v.fat * v.b2b / 100), 'vendido a empresas por mês']];
+leitura = v.b2b >= 20 ? num(v.b2b) + '% da venda vai para empresas. Esse cliente passa a comparar o crédito que recebe de cada fornecedor. Vale simular a opção pelo regime regular.' : 'Venda quase toda ao consumidor final. Em 2027 a carga não muda. O trabalho é ajustar a nota e o cadastro de produtos.';
+} else {
+k = [[brl(hoje), 'PIS e Cofins por mês hoje'], [brl(cbs), 'CBS por mês em 2027'], [brl(dif), 'diferença por mês'], [num(dif / v.fat * 100, 2) + ' pontos', 'efeito sobre o preço para manter a margem'], [num(aliq * 100, 2) + '%', 'alíquota efetiva do cardápio']];
+leitura = 'Comida preparada entra com redução de 40%. Bebida alcoólica paga a alíquota cheia e ainda pode levar imposto seletivo. Com ' + num(v.alc) + '% de álcool na venda, a diferença é de ' + brl(dif) + ' por mês antes de créditos.';
+}
+acao = 'Vira a revisão de regime do cliente em Tributário e Marcas e a posição entregue antes de janeiro.';
+fonte = 'CBS de referência 10,5% (Resolução 61/2026 do Senado), 10,4% em 2027. Regime de bares e restaurantes da LC 214/2025: redução de 40%. Não considera créditos nem IBS, que em 2027 é só teste. A decisão é do advogado com o contador.';
+}
+if (ci === 3) {
+const ret = v.fat * (v.cartao / 100) * aliq; const giro = ret * v.prazo / 30;
+k = [[brl(ret), 'retido por mês na liquidação'], [brl(giro), 'deixa de girar no caixa'], [num(giro / (v.fat / 30), 1), 'dias de faturamento'], [num(aliq * 100, 2) + '%', 'alíquota usada']];
+leitura = 'Hoje o tributo fica ' + num(v.prazo) + ' dias no caixa antes do pagamento. No split payment ele sai na hora da venda. A operação precisa de ' + brl(giro) + ' a mais de capital de giro, ou de prazo com fornecedor.';
+acao = 'Entra no painel financeiro do cliente e orienta a conversa de preço e de prazo antes da virada.';
+fonte = 'O calendário do split payment ainda diverge entre as fontes. A conta mostra o efeito quando ele entrar, só com a CBS.';
+}
+if (ci === 4) {
+const ret = v.lucro > 50000 ? v.lucro * 0.1 : 0;
+k = [[brl(ret), 'retido por sócio no mês'], [brl(ret * 12 * v.socios), 'retido por ano na sociedade'], [brl(50000 * v.socios), 'cabe por mês sem retenção'], [brl(v.lucro * 12), 'renda anual por sócio']];
+leitura = v.lucro > 50000 ? 'Acima de R$ 50 mil no mês, a retenção de 10% incide sobre o total, não só sobre o excedente. Vale rever o calendário de distribuição e o pró-labore.' : (v.lucro * 12 > 600000 ? 'Sem retenção mensal, mas a renda anual passa de R$ 600 mil e entra na conta do imposto mínimo.' : 'Sem retenção mensal e abaixo da faixa do imposto mínimo. CNPJ e CPF andam juntos: o registro da distribuição precisa estar em ordem.');
+acao = 'Gera a pauta da reunião societária e o registro formal da distribuição.';
+fonte = 'Lei 15.270/2025: 10% na fonte sobre lucros acima de R$ 50 mil por mês, por empresa e por sócio. Imposto mínimo para renda anual acima de R$ 600 mil.';
+}
+if (ci === 5) {
+const ano = 4500000; const dez = Math.max(v.base, 2 * (ano / 12) - v.base);
+const novos = (dez - v.base) / v.ticket; const saem = ((v.base + dez) / 2 / v.ticket) * (v.churn / 100);
+k = [[brl(ano / 12), 'média mensal que a meta exige'], [brl(dez), 'honorários fixos em dezembro para fechar o ano'], [num(novos / 12 + saem, 1), 'contratos novos por mês'], [num(saem, 1), 'dos quais só repõem saídas'], ['7,28%', 'CBS sobre honorários no regime regular']];
+leitura = 'Partindo de ' + brl(v.base) + ' por mês, chegar a R$ 375 mil só em dezembro não fecha R$ 4,5 milhões no ano. Os honorários fixos precisam terminar em ' + brl(dez) + ', ou a diferença vem de êxito, tributário e educação.';
+acao = 'Alimenta Metas 2027 na Direção e a meta semanal de SDRs e closers no Comercial.';
+fonte = 'Honorários fixos, honorário médio e saída são exemplos: entram os seus. Crescimento linear ao longo do ano. Sociedade de advogados tem redução de 30% na LC 214/2025; quem está no Simples segue no DAS.';
+}
+const on = 'background: #c9a96a; color: #121110; font-weight: 600';
+return {
+perfis: P.map((x, i) => ({ nome: x.nome, pick: () => this.setState({ p: i, ov: {} }), st: i === pi ? on : 'background: #1b1917; color: #f3ece0' })),
+calcs: C.map((x, i) => ({ nome: x.nome, area: x.area, pick: () => this.setState({ c: i }), st: i === ci ? 'border-color: #c9a96a; background: #221f1c' : 'border-color: #2e2a26; background: #1b1917' })),
+params: calc.keys.map((key) => ({ label: M[key][0], val: fmt(key), menos: set(key, -M[key][1]), mais: set(key, M[key][1]), am: 'Diminuir ' + M[key][0], ap: 'Aumentar ' + M[key][0] })),
+kpis: k.map((x) => ({ n: x[0], l: x[1] })),
+perfil: ci === 5 ? 'MA Advocacia' : prof.nome + ' · ' + prof.regime,
+titulo: calc.nome, area: calc.area, leitura: leitura, acao: acao, fonte: fonte
+};
+}
+});
+const CI=new Calc();let CV=null;
+function rCalc(){CV=CI.renderVals();
+$('perfis').innerHTML=CV.perfis.map((p,i)=>'<button class="pill" style="'+p.st+'" data-cp="'+i+'">'+p.nome+'</button>').join('');
+$('calcs').innerHTML=CV.calcs.map((c,i)=>'<button class="cc" style="'+c.st+'" data-cc="'+i+'"><span class="lb">'+c.area+'</span><span style="font-size:15px;font-weight:600">'+c.nome+'</span></button>').join('');
+$('cparams').innerHTML='<div class="lb">Parâmetros · '+CV.perfil+'</div>'+CV.params.map((q,i)=>'<div class="prm"><div>'+q.label+'</div><div style="display:flex;align-items:center;gap:8px;flex:none"><button class="st" data-pm="'+i+'" aria-label="'+q.am+'">−</button><div class="pv">'+q.val+'</div><button class="st" data-pp="'+i+'" aria-label="'+q.ap+'">+</button></div></div>').join('')+'<p class="note" style="padding-top:8px">No uso real os parâmetros vêm do cadastro do cliente.</p>';
+$('cout').innerHTML='<div><div class="lb">'+CV.area+'</div><h3 style="font-size:24px;font-weight:600;font-style:italic">'+CV.titulo+'</h3></div><div class="row" style="gap:12px">'+CV.kpis.map((k)=>'<div class="cd kpi" style="flex-basis:170px"><div class="kn" style="font-size:26px">'+k.n+'</div><div class="mu" style="font-size:13px">'+k.l+'</div></div>').join('')+'</div><div class="cd" style="border-color:var(--au)"><div class="lb">Leitura</div><p style="font-size:15px;margin-top:6px">'+CV.leitura+'</p></div><div class="cd"><div class="lb">O que a plataforma faz com isso</div><p style="font-size:14px;margin-top:6px">'+CV.acao+'</p></div><p class="note">'+CV.fonte+'</p>'}
+$('calculadoras').addEventListener('click',(e)=>{let b;if((b=e.target.closest('[data-cp]')))CV.perfis[+b.dataset.cp].pick();else if((b=e.target.closest('[data-cc]')))CV.calcs[+b.dataset.cc].pick();else if((b=e.target.closest('[data-pm]')))CV.params[+b.dataset.pm].menos();else if((b=e.target.closest('[data-pp]')))CV.params[+b.dataset.pp].mais()});
+
+/* 6 hoje e depois */
+const CP=[['AdvBox','Processos, prazos e intimações. Tarefas com pontuação. Quadro de atendimento, financeiro e IA própria.','Gira em torno do processo. Não mostra o cliente de contrato mensal, a sua decisão, a reforma na carteira nem o canal de chegada.','Tudo o que ele faz, em Contencioso, mais os outros nove departamentos. Migra por último e roda em dobro por 60 dias.'],
+['WhatsApp','Velocidade. O empresário já está lá.','Conversa presa no celular de cada pessoa. Sem dono, sem histórico por cliente, sem medida de resposta.','Número oficial do escritório conectado. A conversa cai na ficha do contato ou do cliente e o SDR atende de dentro.'],
+['Financeiro','O método de quem cuida do departamento.','Extrato conferido linha por linha. Honorário mensal e cobrança controlados à parte.','Extrato lido sozinho, baixa automática, avisos de cobrança em sequência e resultado por área e por cliente. O método continua de quem cuida.'],
+['Instagram','Alcance e autoridade. É o seu motor.','Mostra o vídeo que viralizou. Não mostra o vídeo que trouxe contrato.','Painel dos perfis ligado ao Comercial, radar de perfis do setor e pauta puxada das dúvidas reais dos clientes.'],
+['Agenda','Já está no celular de todos.','Separada do cliente, do processo e do contato.','Agenda conectada. Reunião, audiência e palestra na mesma linha, cada uma ligada ao seu registro.'],
+['Canva e grupo da DPD','Rápido para lançar.','Sem área de membros, sem controle de renovação, material solto.','Membros, encontros e biblioteca. O método do escritório vira o conteúdo da comunidade.'],
+['Planilhas e memória','Flexíveis.','Só valem quando alguém atualiza. Dependem de você lembrar.','Cada um trabalha na plataforma. O painel é consequência do trabalho, ao vivo.']];
+function rCp(){$('cps').innerHTML=CP.map((c,i)=>'<button class="tab'+(i===S.cp?' on':'')+'" data-cpi="'+i+'" aria-pressed="'+(i===S.cp)+'">'+c[0]+'</button>').join('');const c=CP[S.cp];$('cpout').innerHTML='<div class="cd" style="flex:1 1 260px"><div class="lb" style="color:var(--mu)">O que faz bem</div><p style="margin-top:6px">'+c[1]+'</p></div><div class="cd" style="flex:1 1 260px"><div class="lb" style="color:var(--al)">O que fica de fora</div><p style="margin-top:6px">'+c[2]+'</p></div><div class="cd" style="flex:1 1 260px;border-color:var(--au)"><div class="lb">Na plataforma única</div><p style="margin-top:6px">'+c[3]+'</p></div>'}
+$('cps').addEventListener('click',(e)=>{const b=e.target.closest('[data-cpi]');if(b){S.cp=+b.dataset.cpi;rCp()}});
+
+/* 7 ondas */
+const W=[['0','Imersão','3 semanas','Departamento por departamento: o que sobe para você, o que há no AdvBox, canais, financeiro. Você recebe o mapa, quem decide o quê e o plano fechado.','Você confere: o mapa bate com a realidade do escritório.'],
+['1','Comando e Comercial','8 semanas','Direção, Comercial, WhatsApp do escritório e agenda conectados. O AdvBox segue como está.','Você confere: casos que sobem por semana e tempo da primeira resposta comercial.'],
+['2','Assessoria, Financeiro e Marketing','8 semanas','Carteira, entregas, reformas, Raio-X, Pasta de Prova e calculadoras. Extrato lido sozinho e cobrança. Painel e radar dos perfis.','Você confere: clientes adequados em cada reforma e lançamentos conferidos sozinhos.'],
+['3','Contencioso','10 a 12 semanas','Processos e prazos na plataforma, em paralelo ao AdvBox por 60 dias. O AdvBox só sai com a sua aprovação por escrito.','Você confere: 60 dias de prazos idênticos nos dois sistemas.'],
+['4','Educação e aplicativos','8 semanas','Casa da DPD, Portal do Empresário na loja de aplicativos e Escritório-modelo.','Você confere: renovação da comunidade e uso do portal pelos clientes.']];
+function rWv(){$('wvs').innerHTML=W.map((w,i)=>'<button class="wv'+(i===S.wv?' on':'')+'" data-wv="'+i+'" aria-pressed="'+(i===S.wv)+'"><span>'+w[0]+'</span><b style="font-size:15px">'+w[1]+'</b><small class="mu">'+w[2]+'</small></button>').join('');const w=W[S.wv];$('wvout').innerHTML='<div class="lb">Onda '+w[0]+' · '+w[1]+' · '+w[2]+'</div><p style="font-size:16px;margin-top:6px">'+w[3]+'</p><p class="mu" style="font-size:14px;margin-top:8px">'+w[4]+'</p>'}
+$('wvs').addEventListener('click',(e)=>{const b=e.target.closest('[data-wv]');if(b){S.wv=+b.dataset.wv;rWv()}});
+
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('abertura').addEventListener('pointermove',(e)=>{const r=e.currentTarget.getBoundingClientRect();e.currentTarget.style.setProperty('--mx',(e.clientX-r.left)+'px');e.currentTarget.style.setProperty('--my',(e.clientY-r.top)+'px')});
+rTema();rSem();rDec();rPlat();rCalc();rCp();rWv();spy();
+const io=('IntersectionObserver' in window)?new IntersectionObserver((es)=>es.forEach((e)=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08}):null;
+document.querySelectorAll('section').forEach((s,i)=>{if(io&&i>0){s.classList.add('fade');io.observe(s)}});
+if(location.hash&&$(location.hash.slice(1)))setTimeout(()=>go(location.hash.slice(1)),50);
+</script>
+</body>
+</html>
