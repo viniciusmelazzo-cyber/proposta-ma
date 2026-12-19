@@ -277,6 +277,41 @@ section+section::after{background:linear-gradient(90deg,transparent,#112B4A 18%,
 @media (max-width:520px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}.gi:last-child{grid-column:1/-1}#semk{grid-template-columns:minmax(0,1fr)}}
 @media (min-width:901px){#cparams{position:sticky;top:84px}}
 .fita{border-radius:0 0 15px 15px}
+/* ---- conteúdo e conexões ---- */
+.flow{display:flex;flex-wrap:wrap;gap:8px 0;align-items:center}
+.flow span{position:relative;font-size:12.5px;padding:8px 14px;border:1px solid var(--ln);border-radius:99px;background:var(--pn);margin-right:26px}
+.flow span:not(:last-child)::after{content:'';position:absolute;right:-21px;top:50%;width:14px;height:1px;background:var(--au)}
+.flow span:last-child{border-color:var(--au);color:var(--au);margin-right:0}
+.tg{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--ln);padding:12px 0;color:var(--tx);min-height:44px}
+.tg i{flex:none;width:40px;height:22px;border-radius:11px;background:var(--ln);position:relative;margin-top:2px;transition:background .2s}
+.tg i::after{content:'';position:absolute;left:3px;top:3px;width:16px;height:16px;border-radius:50%;background:var(--mu);transition:transform .2s,background .2s}
+.tg.on i{background:var(--au)}.tg.on i::after{transform:translateX(18px);background:#121110}
+.tg b{display:block;font-size:14px;font-weight:500}.tg small{display:block;font-size:12px;color:var(--mu);margin-top:2px}
+.fx{margin-top:16px;padding:12px 14px;border-radius:12px;border:1px dashed color-mix(in srgb,var(--ok) 55%,transparent)}
+.fx p{font-size:13px;color:var(--mu);margin-top:4px}
+.sgl{display:flex;flex-direction:column;margin-top:8px}
+.sgi{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--ln);transition:opacity .25s}
+.sgi b{display:block;font-size:14px;font-weight:500}.sgi small{display:block;font-size:12px;color:var(--mu)}
+.sgi>span{flex:none;max-width:46%;text-align:right;font-size:12px;color:var(--ok);font-weight:600}
+.sgi.off{opacity:.55}.sgi.off>span{color:var(--al);font-weight:400}
+.wk{display:flex;flex-direction:column;margin-top:8px}
+.wki{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--ln)}
+.wki em{font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--au);padding-top:3px}
+.wki b{display:block;font-size:15px;font-weight:600}.wki small{display:block;font-size:12px;color:var(--mu);margin-top:2px}
+.wki.vz b{color:var(--al)}
+.nvs{background:linear-gradient(180deg,rgba(10,25,47,0),#0A192F 18%,#0c1a30 82%,rgba(10,25,47,0))}
+.nvs .cd{background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,0) 42%),#10223c;border-color:rgba(200,162,92,.22)}
+.hr{display:flex;flex-direction:column;align-items:flex-start;gap:0;line-height:1.25;font-size:13px;flex:1 1 130px}
+.hr em{font-family:'Cormorant Garamond',serif;font-style:normal;font-size:22px;line-height:1;color:var(--au)}
+.hr.on em{color:#121110}
+.bd{flex:none;font-size:11px;letter-spacing:.04em;padding:5px 10px;border-radius:99px;border:1px solid;white-space:nowrap}
+.bd.ja,.sgi>span.bd.ja{color:var(--ok)}.bd.im,.sgi>span.bd.im{color:var(--au)}.bd.te,.sgi>span.bd.te{color:var(--al)}
+.sgi>span.bd{font-weight:500;max-width:none}
+.dt{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px}.dt.ja,.ct i.bja{background:var(--ok)}.dt.im,.ct i.bim{background:var(--au)}.dt.te,.ct i.bte{background:var(--al)}
+#itout .w3 p+p{margin-top:4px}
+@media (max-width:900px){#itout .wg{grid-column:auto!important}}
+@media (max-width:640px){.flow span{margin-right:0;width:100%;border-radius:10px}.flow span::after{display:none}.sgi{align-items:flex-start;flex-direction:column;gap:4px}.sgi>span{max-width:none;text-align:left}.wki{grid-template-columns:minmax(0,1fr);gap:2px}.hr{flex:1 1 45%}}
+.hr{text-align:left}#mkf{justify-content:center}
 html{-webkit-text-size-adjust:100%}
 body{overflow-wrap:break-word}
 .prm{flex-wrap:wrap}.prm>div:first-child{flex:1 1 120px;min-width:0}
@@ -402,11 +437,42 @@ body{overflow-wrap:break-word}
 <div style="flex:3 1 440px;display:flex;flex-direction:column;gap:14px" id="cout" aria-live="polite"></div>
 </div>
 <p class="note">A calculadora estima. A orientação ao cliente é do advogado do escritório, com o contador quando o tema é tributário. Parâmetros legais a validar pelo seu time.</p>
+<button class="btn next" data-go="conteudo">Seguir: o dia a dia vira conteúdo</button>
+</section>
+
+<section id="conteudo" data-n="6">
+<div class="lb">6 · O dia a dia vira conteúdo</div>
+<h2 class="h2">A pauta da semana sai do que o escritório viveu.</h2>
+<p class="lead">O seu conteúdo já nasce do atendimento. Hoje esse caminho passa pela sua memória. Na plataforma, o que a equipe registra vira sinal, e os critérios que você definir decidem o que vira pauta. Mexa nos critérios e veja a semana mudar.</p>
+<div class="flow"><span>Sinal do dia a dia</span><span>Seus critérios</span><span>Pauta com a resposta guardada</span><span>Você grava</span><span>Publicado com o tema marcado</span><span>Comercial mede o contato</span></div>
+<div class="sg">
+<div class="cd" id="mkc"></div>
+<div class="cd hero" id="mkf" aria-live="polite"></div>
+</div>
+<div class="sg sg2">
+<div class="cd" id="mkl" aria-live="polite"></div>
+<div class="cd" id="mkw" style="border-color:var(--au)" aria-live="polite"></div>
+</div>
+<p class="note">Sinais e números de exemplo. É o mesmo painel de marketing que a Melazzo usa em outros projetos, ajustado aos seus critérios. Regras de publicidade da OAB a validar pelo seu time.</p>
+<button class="btn next" data-go="integracoes">Seguir: as conexões do dia</button>
+</section>
+
+<section id="integracoes" data-n="7" class="nvs">
+<div class="lb">7 · Conexões</div>
+<h2 class="h2">Um dia do escritório, sem ninguém redigitar.</h2>
+<p class="lead">Cada coisa que já acontece fora da plataforma entra por conexão. Escolha um momento do dia e veja o que entra sozinho, onde cai e em que situação essa conexão está hoje.</p>
+<div class="row" style="gap:6px" id="its"></div>
+<div class="cd" id="itout" style="border-color:var(--au)" aria-live="polite"></div>
+<div class="sg sg2">
+<div class="cd" id="itl"></div>
+<div class="cd" id="itb"></div>
+</div>
+<p class="note">Lista para discutir. Cada conexão é confirmada na imersão, junto com o provedor quando há um terceiro envolvido.</p>
 <button class="btn next" data-go="hoje-e-depois">Seguir: hoje e depois</button>
 </section>
 
-<section id="hoje-e-depois" data-n="6" class="cream">
-<div class="lb">6 · Hoje e depois</div>
+<section id="hoje-e-depois" data-n="8" class="cream">
+<div class="lb">8 · Hoje e depois</div>
 <h2 class="h2">Sete ferramentas e a sua memória. Ou uma tela.</h2>
 <p class="lead">Nenhuma ferramenta de hoje é ruim. O problema é que nenhuma conversa com a outra, e quem faz a ligação é você. Clique em cada uma.</p>
 <div class="row" style="gap:10px" id="cps"></div>
@@ -415,8 +481,8 @@ body{overflow-wrap:break-word}
 <button class="btn next" data-go="proposta">Seguir: como entra</button>
 </section>
 
-<section id="proposta" data-n="7">
-<div class="lb">7 · Como entra</div>
+<section id="proposta" data-n="9">
+<div class="lb">9 · Como entra</div>
 <h2 class="h2">Compramos o seu desafio, não vendemos um sistema.</h2>
 <p class="lead">O compromisso é resolver o que trava hoje e o que aparecer no caminho, a cada mudança de lei ou de tamanho. Entra em ondas. Cada onda funciona sozinha, e a seguinte só começa se a anterior entregou o número combinado.</p>
 <div class="gan" id="wvs"></div>
@@ -438,7 +504,7 @@ body{overflow-wrap:break-word}
 
 <script>
 const $=(i)=>document.getElementById(i);
-const CH=[['abertura','Início'],['entrega','Entrega e ganho'],['pesquisa','O que lemos'],['semana','Sua semana'],['decisao','Problema repetido'],['plataforma','Plataforma'],['calculadoras','Calculadoras'],['hoje-e-depois','Hoje e depois'],['proposta','Como entra']];
+const CH=[['abertura','Início'],['entrega','Entrega e ganho'],['pesquisa','O que lemos'],['semana','Sua semana'],['decisao','Problema repetido'],['plataforma','Plataforma'],['calculadoras','Calculadoras'],['conteudo','Conteúdo'],['integracoes','Conexões'],['hoje-e-depois','Hoje e depois'],['proposta','Como entra']];
 const S=Object.assign({tema:0,casos:9,min:15,pct:70,dec:0,d:0,s:0,cp:0,wv:0,calc:{}},(function(){try{return JSON.parse(sessionStorage.getItem('ma')||'{}')}catch(e){return {}}})());
 addEventListener('pagehide',()=>{try{sessionStorage.setItem('ma',JSON.stringify(S))}catch(e){}});
 const num=(x,d)=>x.toLocaleString('pt-BR',{minimumFractionDigits:d||0,maximumFractionDigits:d||0});
@@ -628,6 +694,40 @@ $('cparams').innerHTML='<div class="lb">Parâmetros · '+CV.perfil+'</div>'+CV.p
 $('cout').innerHTML='<div><div class="lb">'+CV.area+'</div><h3 style="font-size:24px;font-weight:600;font-style:italic">'+CV.titulo+'</h3></div><div class="row" style="gap:12px">'+CV.kpis.map((k)=>'<div class="cd kpi" style="flex-basis:170px"><div class="kn" style="font-size:26px">'+k.n+'</div><div class="mu" style="font-size:13px">'+k.l+'</div></div>').join('')+'</div>'+cbar()+'<div class="cd" style="border-color:var(--au)"><div class="lb">Leitura</div><p style="font-size:15px;margin-top:6px">'+CV.leitura+'</p></div><div class="cd"><div class="lb">O que a plataforma faz com isso</div><p style="font-size:14px;margin-top:6px">'+CV.acao+'</p></div><p class="note">'+CV.fonte+'</p>'}
 $('calculadoras').addEventListener('click',(e)=>{let b;if((b=e.target.closest('[data-cp]')))CV.perfis[+b.dataset.cp].pick();else if((b=e.target.closest('[data-cc]')))CV.calcs[+b.dataset.cc].pick();else if((b=e.target.closest('[data-pm]')))CV.params[+b.dataset.pm].menos();else if((b=e.target.closest('[data-pp]')))CV.params[+b.dataset.pp].mais()});
 
+/* 6 conteúdo */
+const FS=['Dúvidas de clientes','Contatos novos','Pedidos que subiram','Mudança de lei','Radar de perfis'];
+const SG=[['Aditivo antes de mudar a escala 5x2',0,9,1,99,'Vídeo curto',9],['CBS no cardápio: o que muda em 2027',1,6,0,99,'Carrossel',7],['Colaborador que some: o passo a passo',2,5,1,99,'Vídeo curto',8],['Motoboy: vínculo ou prestador',1,3,1,12,'Quadro',7],['Registro de marca antes da franquia',4,4,1,99,'Carrossel',6],['Retirada de sócio acima de R$ 50 mil',3,4,1,99,'Vídeo curto',8],['Split payment e o caixa do restaurante',3,2,0,99,'Carrossel',6],['13º e férias coletivas',0,7,1,6,'Vídeo curto',7],['Parecer fora do contrato: como cobrar',2,2,0,99,'Quadro',5]];
+const DW={3:['Segunda','Quarta','Sexta'],4:['Segunda','Terça','Quinta','Sábado'],5:['Segunda','Terça','Quarta','Quinta','Sábado']};
+if(!S.mk)S.mk={vol:3,conf:1,novo:1,src:[1,1,1,1,1],vg:4};
+function rMk(){const m=S.mk,tg=(k,l,d)=>'<button class="tg'+(m[k]?' on':'')+'" data-mk="'+k+'" aria-pressed="'+!!m[k]+'"><i></i><span><b>'+l+'</b><small>'+d+'</small></span></button>',stp=(k,l,v)=>'<div class="prm"><div>'+l+'</div><div style="display:flex;align-items:center;gap:8px;flex:none"><button class="st" data-mks="'+k+'" data-d="-1" aria-label="Diminuir">−</button><div class="pv" style="min-width:64px">'+v+'</div><button class="st" data-mks="'+k+'" data-d="1" aria-label="Aumentar">+</button></div></div>';
+$('mkc').innerHTML='<div class="lb">Os seus critérios</div>'+stp('vol','Mínimo de sinais na semana para virar pauta',m.vol)+stp('vg','Publicações por semana',m.vg)+tg('conf','Só com resposta confirmada na base','O roteiro parte do que o escritório já sabe responder.')+tg('novo','Só tema que você não cobriu nos últimos 30 dias','Evita repetir o vídeo da semana passada.')+'<div class="lb" style="margin-top:14px;color:var(--mu)">De onde o sinal pode vir</div><div class="row" style="gap:6px;margin-top:8px">'+FS.map((f,i)=>'<button class="pill'+(m.src[i]?' on':'')+'" data-mkf="'+i+'" aria-pressed="'+!!m.src[i]+'" style="font-size:13px;padding:8px 12px">'+f+'</button>').join('')+'</div><div class="fx"><div class="lb" style="color:var(--ok)">Regras fixas, sempre ligadas</div><p>Nome, valor e detalhe de caso nunca saem da plataforma. Conteúdo informativo, sem promessa de resultado, dentro do Provimento 205/2021 da OAB.</p></div>';
+const R=SG.map((g)=>{let w='';if(!m.src[g[1]])w='fonte desligada';else if(g[2]<m.vol)w='só '+g[2]+' sinais na semana';else if(m.conf&&!g[3])w='sem resposta confirmada: sobe para a sua posição';else if(m.novo&&g[4]<30)w='você falou disso há '+g[4]+' dias';return{g:g,w:w}});
+const ok=R.filter((r)=>!r.w).sort((a,b)=>b.g[6]-a.g[6]||b.g[2]-a.g[2]),tot=SG.reduce((a,g)=>a+g[2],0),sem=ok.slice(0,m.vg);
+$('mkf').innerHTML='<div class="lb">A semana, em funil</div><div class="big"><b>'+sem.length+'</b><span>pautas prontas para gravar<br>de '+tot+' sinais registrados pela equipe</span></div><div class="cmp">'+[['Sinais do dia a dia na semana',tot,tot,''],['Temas diferentes',SG.length,SG.length,''],['Passam nos seus critérios',ok.length,SG.length,'g'],['Entram na semana',sem.length,SG.length,'g']].map((x,i)=>'<div class="cr1"><span>'+x[0]+'</span><b>'+x[1]+'</b></div><div class="ct"><i class="'+x[3]+'" style="width:'+Math.max(1.5,(i===0?100:x[1]/x[2]*100))+'%"></i></div>').join('')+'</div>';
+$('mkl').innerHTML='<div class="lb">Sinais da semana</div><div class="sgl">'+R.map((r)=>'<div class="sgi'+(r.w?' off':'')+'"><div><b>'+r.g[0]+'</b><small>'+FS[r.g[1]]+' · '+r.g[2]+' sinais</small></div><span>'+(r.w?r.w:'vira pauta')+'</span></div>').join('')+'</div>';
+const dw=DW[m.vg];$('mkw').innerHTML='<div class="lb">A semana de conteúdo</div><div class="wk">'+dw.map((d,i)=>{const r=sem[i];return r?'<div class="wki"><em>'+d+'</em><div><b>'+r.g[0]+'</b><small>'+r.g[5]+' · veio de '+FS[r.g[1]].toLowerCase()+' · roteiro parte da resposta guardada</small><div class="pt" style="margin-top:8px"><i style="width:'+r.g[6]*10+'%"></i></div><small>nota editorial '+r.g[6]+' de 10</small></div></div>':'<div class="wki vz"><em>'+d+'</em><div><b>Vaga aberta</b><small>Nenhum sinal passou. Afrouxe um critério ou use a vaga para bastidor.</small></div></div>'}).join('')+'</div><p class="mu" style="font-size:13px;margin-top:12px">Cada publicação sai marcada com o tema. Quando o contato chega, o Comercial registra de qual vídeo ele veio.</p>'}
+$('conteudo').addEventListener('click',(e)=>{let b;const m=S.mk;if((b=e.target.closest('[data-mk]')))m[b.dataset.mk]=m[b.dataset.mk]?0:1;else if((b=e.target.closest('[data-mkf]')))m.src[+b.dataset.mkf]=m.src[+b.dataset.mkf]?0:1;else if((b=e.target.closest('[data-mks]'))){const k=b.dataset.mks;m[k]=Math.max(k==='vg'?3:1,Math.min(k==='vg'?5:9,m[k]+(+b.dataset.d)))}else return;rMk()});
+
+/* 7 conexões */
+const ST=[['ja','Já roda em clientes da Melazzo'],['im','Entra nesta implantação'],['te','Depende de um terceiro']];
+const IT=[['08h','Saiu uma intimação','Tribunais','Andamentos e publicações chegam por um provedor de dados dos tribunais.','O prazo nasce na agenda do advogado responsável, ligado ao processo e ao cliente.','te','3'],
+['09h','Empresário manda áudio','WhatsApp do escritório','Número oficial do escritório, pela plataforma da Meta.','A conversa cai na ficha do cliente e vira pedido com dono. Se já houver resposta parecida, ela aparece para quem atende.','im','1'],
+['10h','Reunião marcada','Agenda','Google ou Microsoft, a que a equipe já usa.','Reunião, audiência e palestra na mesma linha, cada uma ligada ao seu registro.','im','1'],
+['11h','Contrato aprovado','Assinatura eletrônica','O documento sai para assinatura por um serviço de assinatura digital.','Volta assinado para a pasta do cliente e libera o primeiro honorário.','im','2'],
+['14h','Honorário cai na conta','Banco, só leitura','Autorização feita no próprio banco, sem senha na plataforma.','O extrato é lido sozinho, a mensalidade é baixada e o atraso entra na sequência de cobrança.','ja','2'],
+['15h','Dúvida no aplicativo','Portal do Empresário','Aplicativo com a marca MA nas lojas da Apple e do Google.','A dúvida do cliente vira pedido para a equipe e sinal para a pauta de conteúdo.','ja','4'],
+['16h','Palestra em evento','QR da palestra','Código próprio de cada evento.','O contato entra no Comercial com a origem marcada e prazo de primeira resposta.','im','1'],
+['18h','Vídeo publicado','Instagram','Conta profissional conectada.','Alcance e publicações no painel, ao lado dos contatos que cada tema gerou.','im','2']];
+const IX=[['AdvBox','Carga do histórico e 60 dias em paralelo','te','3'],['Cobrança por Pix e boleto','Aviso e baixa em sequência','im','2'],['Nota fiscal de serviço','Emitida a partir do honorário recebido','im','2'],['Avisos por e-mail','Resumo diário e alerta do que é grave','ja','1'],['Consulta de CNPJ e de marca','Cadastro do cliente e Vigia de Marca','im','2'],['Gravação de reunião','Ata e pedidos saem da transcrição','im','1']];
+if(S.it==null)S.it=0;
+const stn=(k)=>ST.find((x)=>x[0]===k)[1];
+function rIt(){$('its').innerHTML=IT.map((x,i)=>'<button class="tab hr'+(i===S.it?' on':'')+'" data-it="'+i+'" aria-pressed="'+(i===S.it)+'"><em>'+x[0]+'</em>'+x[1]+'</button>').join('');const x=IT[S.it];
+$('itout').innerHTML='<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center"><div class="lb">'+x[0]+' · '+x[1]+'</div><span class="bd '+x[5]+'">'+stn(x[5])+' · onda '+x[6]+'</span></div><div class="w3"><div><div class="lb" style="color:var(--mu)">A conexão</div><p><b>'+x[2]+'</b></p><p class="mu" style="font-size:14px">'+x[3]+'</p></div><div class="wg" style="grid-column:span 2"><div class="lb">O que entra sozinho</div><p>'+x[4]+'</p></div></div>';
+const all=IT.map((x)=>[x[2],x[4],x[5],x[6]]).concat(IX);
+$('itl').innerHTML='<div class="lb">Todas as conexões</div><div class="sgl">'+all.map((a)=>'<div class="sgi"><div><b>'+a[0]+'</b>'+(a[1].length<60?'<small>'+a[1]+'</small>':'')+'</div><span class="bd '+a[2]+'">onda '+a[3]+'</span></div>').join('')+'</div>';
+$('itb').innerHTML='<div class="lb">Em que pé cada uma está</div><div class="cmp">'+ST.map((t)=>{const n=all.filter((a)=>a[2]===t[0]).length;return'<div class="cr1"><span><i class="dt '+t[0]+'"></i>'+t[1]+'</span><b>'+n+'</b></div><div class="ct"><i class="b'+t[0]+'" style="width:'+(n/all.length*100)+'%"></i></div>'}).join('')+'</div><p class="mu" style="font-size:13.5px;margin-top:16px">Tribunais e AdvBox são as duas que não dependem só de nós. Por isso o contencioso entra por último e roda em dobro por 60 dias.</p>'}
+$('its').addEventListener('click',(e)=>{const b=e.target.closest('[data-it]');if(b){S.it=+b.dataset.it;rIt()}});
+
 /* 6 hoje e depois */
 const CP=[['AdvBox','Processos, prazos e intimações. Tarefas com pontuação. Quadro de atendimento, financeiro e IA própria.','Gira em torno do processo. Não mostra o cliente de contrato mensal, a sua decisão, a reforma na carteira nem o canal de chegada.','Tudo o que ele faz, em Contencioso, mais os outros nove departamentos. Migra por último e roda em dobro por 60 dias.'],
 ['WhatsApp','Velocidade. O empresário já está lá.','Conversa presa no celular de cada pessoa. Sem dono, sem histórico por cliente, sem medida de resposta.','Número oficial do escritório conectado. A conversa cai na ficha do contato ou do cliente e o SDR atende de dentro.'],
@@ -655,7 +755,7 @@ function rWv(){$('wvs').innerHTML='<div class="gax"><span></span><div><span>iní
 $('wvs').addEventListener('click',(e)=>{const b=e.target.closest('[data-wv]');if(b){S.wv=+b.dataset.wv;rWv()}});
 
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)$('abertura').addEventListener('pointermove',(e)=>{const r=e.currentTarget.getBoundingClientRect();e.currentTarget.style.setProperty('--mx',(e.clientX-r.left)+'px');e.currentTarget.style.setProperty('--my',(e.clientY-r.top)+'px')});
-rTema();rSem();rDec();rPlat();rCalc();rCp();rWv();spy();
+rTema();rSem();rDec();rPlat();rCalc();rMk();rIt();rCp();rWv();spy();
 const io=('IntersectionObserver' in window)?new IntersectionObserver((es)=>es.forEach((e)=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.08}):null;
 document.querySelectorAll('section').forEach((s,i)=>{if(io&&i>0){s.classList.add('fade');io.observe(s)}});
 if(location.hash&&$(location.hash.slice(1)))setTimeout(()=>go(location.hash.slice(1)),50);
